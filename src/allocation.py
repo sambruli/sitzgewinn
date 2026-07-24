@@ -55,10 +55,20 @@ def allocate_hagenbach_bischoff(votes: list[int], seats: int) -> list[int]:
     implemented since it practically never occurs in the 2023 data; ties
     are left detectable by callers if needed.
     """
+    assigned, _ = _allocate_with_remainder(votes, seats)
+    return assigned
+
+
+def _allocate_with_remainder(votes: list[int], seats: int) -> tuple[list[int], list[int]]:
+    """Core of `allocate_hagenbach_bischoff`, additionally returning how
+    many of each entity's seats came from the remainder step (spec 2.1
+    step 3) rather than the initial quota-based pass (steps 1-2) — used to
+    compute Restmandate counts. See `compute_restmandate`.
+    """
     total_votes = sum(votes)
     n = len(votes)
     if seats <= 0 or total_votes == 0:
-        return [0] * n
+        return [0] * n, [0] * n
 
     quota = distribution_number(total_votes, seats)
     assigned = [v // quota for v in votes]
@@ -74,9 +84,12 @@ def allocate_hagenbach_bischoff(votes: list[int], seats: int) -> list[int]:
         # it. Fall back to the fully iterative highest-averages procedure,
         # which is mathematically equivalent to Hagenbach-Bischoff in the
         # ordinary case and — since it assigns exactly `seats` seats one at
-        # a time — can never overshoot.
+        # a time — can never overshoot. (In this fallback every seat is
+        # technically assigned via the remainder loop below; harmless since
+        # real 2023 data never triggers it.)
         assigned = [0] * n
 
+    remainder = [0] * n
     remaining = seats - sum(assigned)
     while remaining > 0:
         best_i = max(
@@ -84,8 +97,9 @@ def allocate_hagenbach_bischoff(votes: list[int], seats: int) -> list[int]:
             key=lambda i: (votes[i] / (assigned[i] + 1), -i),
         )
         assigned[best_i] += 1
+        remainder[best_i] += 1
         remaining -= 1
-    return assigned
+    return assigned, remainder
 
 
 def _allocate_tree(nodes: list[Node], seats: int) -> None:
@@ -155,6 +169,48 @@ def allocate_canton(rows: list[dict], seats: int) -> dict[int, int]:
     tree = build_canton_tree(rows)
     _allocate_tree(tree, seats)
     return collect_seats(tree)
+
+
+def compute_restmandate(rows: list[dict], seats: int) -> dict[int, int]:
+    """Per-list Restmandate count (spec 2.1 step 3: seats awarded via the
+    highest-quotient remainder step rather than the initial quota pass).
+
+    Scoped to Hauptverbindungen only, not the full three-level tree:
+    Unterlistenverbindungen rarely carry independent weight (usually just
+    one party's own family of lists) and re-allocating within each
+    Unterverbindung as its own quota/remainder step tends to wash out
+    whatever remainder happened at the Hauptverbindung level above it — the
+    politically meaningful question is whether *the Hauptverbindung*
+    picked up a Restmandat, not whether a sub-group of one party's own
+    lists did. So each Hauptverbindung's (or standalone list's) seat
+    budget is divided directly among its member lists in one flat step,
+    skipping the Unterverbindung layer that `allocate_canton` otherwise
+    respects for the actual seat count (which stays correct either way —
+    this is a separate, informational computation).
+    """
+    groups: dict = {}
+    order: list = []
+    for r in rows:
+        key = r["main_connection"] or ("__leaf__", r["list_id"])
+        if key not in groups:
+            groups[key] = []
+            order.append(key)
+        groups[key].append(r)
+
+    group_votes = [sum(r["votes"] for r in groups[key]) for key in order]
+    top_seats, top_remainder = _allocate_with_remainder(group_votes, seats)
+
+    restmandate: dict[int, int] = {}
+    for key, group_seats, group_remainder in zip(order, top_seats, top_remainder):
+        group_rows = groups[key]
+        if isinstance(key, tuple):  # standalone list, no Hauptverbindung
+            restmandate[group_rows[0]["list_id"]] = group_remainder
+            continue
+        list_votes = [r["votes"] for r in group_rows]
+        _, list_remainder = _allocate_with_remainder(list_votes, group_seats)
+        for r, remainder in zip(group_rows, list_remainder):
+            restmandate[r["list_id"]] = remainder
+    return restmandate
 
 
 def allocate_all_cantons(df: pd.DataFrame, seats_by_canton: pd.Series) -> pd.Series:

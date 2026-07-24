@@ -1,4 +1,5 @@
 import pandas as pd
+import pytest
 
 from src.loader import canton_seats, load_lists, proporz_lists
 from src.margins import (
@@ -10,6 +11,7 @@ from src.margins import (
     national_closest_gains,
     national_closest_seats,
     party_seats,
+    party_vote_share_pct,
 )
 
 
@@ -102,6 +104,13 @@ def test_allocation_never_over_or_under_shoots_seat_count_under_perturbation():
                 delta = int(own_votes * delta_fraction)
                 perturbed = apply_perturbation(rows, int(party_id), delta, "C")
                 assert sum(all_party_seats(perturbed, seats).values()) == seats
+
+
+def test_party_vote_shares_sum_to_100_percent_of_canton():
+    df = proporz_lists(load_lists())
+    zh = _canton(df, "Zürich")
+    shares = [party_vote_share_pct(zh, int(pid)) for pid in zh["party_id"].unique()]
+    assert sum(shares) == pytest.approx(100.0, abs=1e-6)
 
 
 def test_national_closest_seats_sorted_ascending_and_nonempty():

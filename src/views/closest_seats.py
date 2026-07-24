@@ -2,7 +2,13 @@ import pandas as pd
 import streamlit as st
 
 from src.margins import national_closest_seats
-from src.views.common import assumption_selector, party_name_lookup, render_disclaimer, render_ranking_table
+from src.views.common import (
+    assumption_selector,
+    party_name_lookup,
+    party_shares_by_canton,
+    render_disclaimer,
+    render_ranking_table,
+)
 
 
 def render(df: pd.DataFrame, seats_by_canton: pd.Series) -> None:
@@ -23,10 +29,13 @@ def render(df: pd.DataFrame, seats_by_canton: pd.Series) -> None:
 
     names = party_name_lookup(df)
     canton_totals = df.groupby("canton_name")["votes"].sum()
+    party_shares = party_shares_by_canton(df)
 
     with st.spinner("Berechne Margen für alle Kantone…"):
         losses = national_closest_seats(df, seats_by_canton, assumption=assumption)
-    render_ranking_table(losses, names, canton_totals, "Stimmen bis Sitzverlust", "Partei, an die der Sitz ginge")
+    render_ranking_table(
+        losses, names, canton_totals, party_shares, "Stimmen bis Sitzverlust", "Partei, an die der Sitz ginge"
+    )
     st.caption(
         f"{len(losses)} Mandate ausgewertet (alle 194 Proporzmandate, "
         "je einmal pro Partei mit Sitz im Kanton). Einerwahlkreise (Majorz) "

@@ -15,23 +15,35 @@ NA_COLOR = "background-color: #e0e0e0; color: #999;"
 LIGHTEN_FACTOR = 0.35
 
 METRIC_LABELS = {
-    "absolute": "Stimmen (absolut)",
     "canton": "% aller gültigen Stimmen im Kanton",
-    "party": "% der Parteistimmen",
+    "absolute": "Stimmen (absolut)",
 }
 
 
+# The six parties present in (almost) every canton, in a fixed
+# left-to-right political order rather than left to an arbitrary tie-break
+# among equal canton-coverage counts.
+MAJOR_PARTY_ORDER = ["GRÜNE", "SP", "GLP", "Mitte", "FDP", "SVP"]
+
+
 def _party_order(df: pd.DataFrame) -> list[int]:
-    """Party columns ordered by how many cantons they field a list in,
-    descending — national parties first, then partial-coverage ones (e.g.
-    EDU, PdA), then single-canton parties last (whether small, like CSP, or
-    large within their canton, like MCG/Lega). 'Übrige' is excluded: it
-    pools unrelated small/independent lists under one party_id per canton,
-    so a margin computed for it doesn't describe one real party.
+    """Party columns ordered: the six major parties first, in
+    MAJOR_PARTY_ORDER, then every other party by how many cantons they
+    field a list in, descending — partial-coverage ones (e.g. EDU, PdA)
+    before single-canton parties (whether small, like CSP, or large within
+    their canton, like MCG/Lega). 'Übrige' is excluded: it pools unrelated
+    small/independent lists under one party_id per canton, so a margin
+    computed for it doesn't describe one real party.
     """
     real_parties = df[df["party_name_de"] != OTHERS_PARTY_NAME]
+    names = party_name_lookup(df)
     coverage = real_parties.groupby("party_id")["canton_name"].nunique()
-    return list(coverage.sort_values(ascending=False).index)
+
+    major_ids = [pid for name in MAJOR_PARTY_ORDER for pid in names[names == name].index]
+    rest_ids = coverage.index.difference(major_ids)
+    rest_sorted = coverage.loc[rest_ids].sort_values(ascending=False).index
+
+    return major_ids + list(rest_sorted)
 
 
 def _build_matrix(
@@ -43,17 +55,16 @@ def _build_matrix(
     assumption: str,
 ) -> pd.DataFrame:
     """`metric` picks what's shown/colored:
+    - "canton" (default): margin as % of the canton's total valid votes —
+      the same convention as Listenstärke %, so it reads on the familiar
+      "share of 100%" scale and stays directly comparable across parties of
+      very different sizes (unlike % of a party's own votes, which makes
+      the same absolute vote gap look tiny for a big party and huge for a
+      small one — dropped from this toggle for exactly that reason; still
+      the definition used by Kanton im Detail, per spec 4.2/4.3).
     - "absolute": raw votes needed. Simplest reading, but dominated by
       canton size — a safe seat in a small canton and a tight one in a big
       canton can show similar absolute numbers.
-    - "canton": margin as % of the canton's total valid votes. Removes the
-      party-size bias that % of a party's own votes has (same absolute vote
-      gap reads as tiny for a big party, huge for a small one) and, being a
-      percentage, cross-canton size differences too.
-    - "party": margin as % of the party's own votes — what spec 4.2/4.3
-      defines and what Kanton im Detail shows. Also genuinely interesting
-      in its own right (how big a swing this is *for that party*), just not
-      directly comparable across parties of very different sizes.
     """
     proporz_cantons = sorted(seats_by_canton.index)
     names = party_name_lookup(df)
@@ -74,10 +85,8 @@ def _build_matrix(
                 row[party_name] = np.nan
             elif metric == "absolute":
                 row[party_name] = float(margin.votes_needed)
-            elif metric == "canton":
+            else:  # "canton"
                 row[party_name] = 100 * margin.votes_needed / total_votes
-            else:
-                row[party_name] = margin.votes_needed_pct
         rows[canton_name] = row
 
     matrix = pd.DataFrame.from_dict(rows, orient="index")
@@ -171,15 +180,16 @@ def _render_section(
 def render(df: pd.DataFrame, seats_by_canton: pd.Series) -> None:
     st.title("Parteien")
     st.markdown(
-        "Heatmaps über alle Kantone und Parteien hinweg: Verlust- und "
-        "Gewinnmarge nebeneinander, je einmal pro Partei und Kanton."
+        "Heatmaps über alle Kantone und Parteien hinweg: Marge bis zum "
+        "Sitzgewinn und bis zum Sitzverlust nebeneinander, je einmal pro "
+        "Partei und Kanton."
     )
     render_disclaimer()
     st.caption(
-        "Drei Ansichten pro Tabelle, umschaltbar: Stimmen absolut, % aller "
-        "gültigen Stimmen im Kanton (parteigrössenneutral, direkt zwischen "
-        "Parteien vergleichbar) oder % der Parteistimmen (wie knapp es für "
-        "diese Partei selbst war). Farbskala rein numerisch, nicht nach "
+        "Zwei Ansichten pro Tabelle, umschaltbar: % aller gültigen Stimmen "
+        "im Kanton (Standard, parteigrössenneutral und direkt zwischen "
+        "Parteien vergleichbar — dieselbe Konvention wie Listenstärke %) "
+        "oder Stimmen absolut. Farbskala rein numerisch, nicht nach "
         "Partei; je knapper (kleiner der Wert), desto kräftiger die Farbe. "
         "Parteien sind nach Anzahl Kantone sortiert, in denen sie antreten "
         "(verbreitete zuerst). Die Sammelposition 'Übrige' ist "
@@ -194,23 +204,23 @@ def render(df: pd.DataFrame, seats_by_canton: pd.Series) -> None:
     _render_section(
         df,
         seats_by_canton,
-        loss_margin,
+        gain_margin,
         party_order,
-        "Reds_r",
-        "Verlustmarge",
-        "Berechne Verlustmargen für alle Kantone und Parteien…",
-        "loss_metric",
+        "Greens_r",
+        "Marge bis zum Sitzgewinn",
+        "Berechne Gewinnmargen für alle Kantone und Parteien…",
+        "gain_metric",
         assumption,
     )
 
     _render_section(
         df,
         seats_by_canton,
-        gain_margin,
+        loss_margin,
         party_order,
-        "Greens_r",
-        "Gewinnmarge",
-        "Berechne Gewinnmargen für alle Kantone und Parteien…",
-        "gain_metric",
+        "Reds_r",
+        "Marge bis zum Sitzverlust",
+        "Berechne Verlustmargen für alle Kantone und Parteien…",
+        "loss_metric",
         assumption,
     )

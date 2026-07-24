@@ -274,6 +274,19 @@ def canton_total_votes(df_canton: pd.DataFrame) -> int:
     return int(df_canton["votes"].sum())
 
 
+def party_vote_share_pct(df_canton: pd.DataFrame, party_id: int) -> float:
+    """This party's current % share of the canton's total valid votes,
+    aggregated across all of its own lists — Listenstärke % applied at
+    party level. The reference point to show next to a margin expressed in
+    the same % of canton total convention (how close is that margin to
+    where the party already stands)."""
+    total_votes = canton_total_votes(df_canton)
+    if total_votes == 0:
+        return 0.0
+    own_votes = df_canton.loc[df_canton["party_id"] == party_id, "votes"].sum()
+    return 100 * own_votes / total_votes
+
+
 def connection_effect(df_canton: pd.DataFrame, seats: int) -> pd.DataFrame:
     """Compare each list's seats with vs. without list connections in this
     canton (spec 4.6): what if `main_connection`/`sub_connection` were

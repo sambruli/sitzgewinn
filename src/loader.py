@@ -24,6 +24,12 @@ MAJORZ_CANTONS = {
     "Appenzell Innerrhoden",
 }
 
+# BFS's own short label for a party occasionally isn't the name it's
+# actually known by. "FGA" is BFS's internal code for Zürich's "AL –
+# Alternative Liste" (French/Italian code "AVF") — displayed as "AL" here
+# since that's the name the party and its voters actually use.
+PARTY_NAME_DE_OVERRIDES = {"FGA": "AL"}
+
 COLUMN_MAP = {
     "wahl_jahr": "year",
     "kanton_nummer": "canton_id",
@@ -55,6 +61,8 @@ def load_lists(csv_path: Path | str = DEFAULT_CSV) -> pd.DataFrame:
 
     for col in ("main_connection", "sub_connection"):
         df[col] = df[col].fillna("")
+
+    df["party_name_de"] = df["party_name_de"].replace(PARTY_NAME_DE_OVERRIDES)
 
     df["is_majorz"] = df["canton_name"].isin(MAJORZ_CANTONS)
     df["list_id"] = df["list_id"].astype(int)

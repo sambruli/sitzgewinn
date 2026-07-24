@@ -68,29 +68,46 @@ def party_name_lookup(df: pd.DataFrame) -> pd.Series:
     return df.drop_duplicates("party_id").set_index("party_id")["party_name_de"]
 
 
+def party_shares_by_canton(df: pd.DataFrame) -> pd.Series:
+    """Every (canton, party)'s current % share of that canton's total valid
+    votes — Listenstärke % aggregated to party level. Indexed by
+    (canton_name, party_id); used as the reference point shown next to a
+    margin expressed in the same % of canton total convention.
+    """
+    party_votes = df.groupby(["canton_name", "party_id"])["votes"].sum()
+    canton_totals = df.groupby("canton_name")["votes"].sum()
+    return 100 * party_votes / party_votes.index.get_level_values("canton_name").map(canton_totals)
+
+
 def render_ranking_table(
     ranking: pd.DataFrame,
     names: pd.Series,
     canton_totals: pd.Series,
+    party_shares: pd.Series,
     votes_col_label: str,
     other_party_col_name: str,
 ) -> None:
     """Shared table for the national loss-margin (Knappste Mandate) and
     gain-margin (Grösste Herausforderer) rankings: absolute votes and % of
-    the canton's total valid votes, both sortable by clicking the header.
+    the canton's total valid votes, both sortable by clicking the header,
+    plus the party's current vote share right next to the margin % for
+    direct comparison.
     """
     pct_col = "% aller Stimmen im Kanton"
+    share_col = "Aktueller Wähneranteil %"
+    share_index = pd.MultiIndex.from_arrays([ranking["canton_name"], ranking["party_id"]])
     ranking = ranking.assign(
         Partei=ranking["party_id"].map(names),
         **{
             other_party_col_name: ranking["other_party_id"].map(names),
             pct_col: 100 * ranking["votes_needed"] / ranking["canton_name"].map(canton_totals),
+            share_col: party_shares.reindex(share_index).to_numpy(),
         },
     )
     ranking = ranking.rename(columns={"canton_name": "Kanton", "votes_needed": votes_col_label})
-    display_cols = ["Kanton", "Partei", votes_col_label, pct_col, other_party_col_name]
+    display_cols = ["Kanton", "Partei", votes_col_label, share_col, pct_col, other_party_col_name]
     st.dataframe(
-        ranking[display_cols].style.format({pct_col: "{:.2f}%"}),
+        ranking[display_cols].style.format({share_col: "{:.2f}%", pct_col: "{:.2f}%"}),
         use_container_width=True,
         hide_index=True,
     )
