@@ -1,0 +1,639 @@
+wahl_jahr;kanton_nummer;kanton_bezeichnung;liste_nummer_bfs;liste_nummer_kanton;liste_bezeichnung;liste_verbindung;liste_unterlistenverbindung;partei_id;partei_bezeichnung_de;partei_bezeichnung_fr;partei_bezeichnung_it;partei_bezeichnung_en;anzahl_gewaehlte;stimmen_liste;listen_staerke
+2023;1;Zürich;1;1;SVP Schweizerische Volkspartei;A;A1;4;SVP;UDC;UDC;SVP;10;4207258;26.305555903
+2023;1;Zürich;2;2;SP – Sozialdemokratische Partei;B;B1;3;SP;PS;PS;SP;8;3187598;19.930210457
+2023;1;Zürich;3;3;GRÜNE;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;4;1362837;8.5210331503
+2023;1;Zürich;4;4;Grünliberale – GLP;C;C1;31;GLP;PVL;PVL;GLP;4;1703984;10.654028436
+2023;1;Zürich;5;5;FDP.Die Liberalen;A;A2;1;FDP;PLR;PLR;FDP;5;1951522;12.201740675
+2023;1;Zürich;6;6;Die Mitte;C;C2;34;Mitte;Centre;Centro;Centre;3;1088126;6.8034238267
+2023;1;Zürich;7;7;Evangelische Volkspartei (EVP);D;D1;7;EVP;PEV;PEV;EVP;1;397078;2.4826995461
+2023;1;Zürich;8;8;AL – Alternative Liste;B;;12;FGA;AVF;AVF;FGA;0;155311;0.9710700396
+2023;1;Zürich;9;9;EDU;E;E1;16;EDU;UDF;UDF;EDU;1;215956;1.3502482212
+2023;1;Zürich;10;10;GRÜNE, Junge Grüne – Klima vor Profit;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;123009;0.7691042779
+2023;1;Zürich;11;11;Grünliberale – GLP, Junge Grünliberale (JGLP);C;C1;31;GLP;PVL;PVL;GLP;0;102292;0.6395728345
+2023;1;Zürich;12;12;SP – Sozialdemokratische Partei, JUSO;B;B1;3;SP;PS;PS;SP;0;67712;0.4233640536
+2023;1;Zürich;13;13;Grünliberale – GLP, GLP Wirtschaft;C;C1;31;GLP;PVL;PVL;GLP;0;80216;0.5015443484
+2023;1;Zürich;14;14;SVP Schweizerische Volkspartei – Ü55 Liste;A;A1;4;SVP;UDC;UDC;SVP;0;38068;0.2380172317
+2023;1;Zürich;15;15;SVP Schweizerische Volkspartei – Junge SVP;A;A1;4;SVP;UDC;UDC;SVP;0;50996;0.3188485538
+2023;1;Zürich;16;16;Evangelische Volkspartei (EVP) – Junge EVP;D;D1;7;EVP;PEV;PEV;EVP;0;29266;0.1829834061
+2023;1;Zürich;17;17;Die Mitte – Frauen;C;C2;34;Mitte;Centre;Centro;Centre;0;68499;0.4282847103
+2023;1;Zürich;18;18;FDP.Die Liberalen, Jungfreisinnige;A;A2;1;FDP;PLR;PLR;FDP;0;40370;0.252410309
+2023;1;Zürich;19;19;Grünliberale – GLP, senior GLP;C;C1;31;GLP;PVL;PVL;GLP;0;32507;0.2032475084
+2023;1;Zürich;20;20;Evangelische Volkspartei (EVP) – Frauen EVP;D;D1;7;EVP;PEV;PEV;EVP;0;27756;0.1735422476
+2023;1;Zürich;21;21;Die Mitte – Die Junge Mitte Nord-Ost;C;C2;34;Mitte;Centre;Centro;Centre;0;31677;0.1980579975
+2023;1;Zürich;22;22;SVP Schweizerische Volkspartei – KMU / Unternehmerliste;A;A1;4;SVP;UDC;UDC;SVP;0;52172;0.326201403
+2023;1;Zürich;23;23;Die Mitte – Die Erfahrenen;C;C2;34;Mitte;Centre;Centro;Centre;0;41809;0.2614075454
+2023;1;Zürich;24;24;SP – Sozialdemokratische Partei, SP60+;B;B1;3;SP;PS;PS;SP;0;44571;0.2786767372
+2023;1;Zürich;25;25;SVP Schweizerische Volkspartei – Secondos;A;A1;4;SVP;UDC;UDC;SVP;0;26549;0.1659955733
+2023;1;Zürich;26;26;Die Mitte – Die Junge Mitte Süd-West;C;C2;34;Mitte;Centre;Centro;Centre;0;22181;0.1386849904
+2023;1;Zürich;27;27;SP – Sozialdemokratische Partei, SP Queer;B;B1;3;SP;PS;PS;SP;0;81375;0.5087909065
+2023;1;Zürich;28;28;GRÜNE, LGBTIQ+;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;46201;0.2888681864
+2023;1;Zürich;29;29;Die Mitte – Wirtschaft und Gesellschaft AWG;C;C2;34;Mitte;Centre;Centro;Centre;0;50546;0.3160349635
+2023;1;Zürich;30;30;Grünliberale – GLP, GLP Gesundheit;C;C1;31;GLP;PVL;PVL;GLP;0;59067;0.3693118583
+2023;1;Zürich;31;31;GRÜNE, Für nachhaltiges Wirtschaften;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;56452;0.3529617727
+2023;1;Zürich;32;32;SansPapiersPolitiques;;;35;Übrige;Autres;Altri;Others;0;6368;0.0398154285
+2023;1;Zürich;33;33;MASS-VOLL! Bewegung für Freiheit, Souveränität und Grundrechte;E;;35;Übrige;Autres;Altri;Others;0;104355;0.6524715827
+2023;1;Zürich;34;34;Digital-liberale Allianz – Piratenpartei Schweiz;D;D2;35;Übrige;Autres;Altri;Others;0;64216;0.4015055834
+2023;1;Zürich;35;35;EDU Junge Christen;E;E1;16;EDU;UDF;UDF;EDU;0;22041;0.1378096512
+2023;1;Zürich;36;36;Libertäre Partei (LP);;;35;Übrige;Autres;Altri;Others;0;8195;0.051238605
+2023;1;Zürich;37;37;Schweizer Demokraten (SD);E;;14;SD;DS;DS;SD;0;15872;0.0992384549
+2023;1;Zürich;38;38;Aufrecht Zürich;E;;35;Übrige;Autres;Altri;Others;0;178315;1.114900774
+2023;1;Zürich;39;39;Digital-liberale Allianz – zh.digital;D;D2;35;Übrige;Autres;Altri;Others;0;5005;0.0312933762
+2023;1;Zürich;40;40;Ethische Unternehmer:innen und Führungskräfte;D;;35;Übrige;Autres;Altri;Others;0;27298;0.170678638
+2023;1;Zürich;41;41;Partei der Arbeit;B;;9;PdA/Sol.;PST/Sol.;PdL/Sol.;PdA/Sol.;0;48711;0.3045617677
+2023;1;Zürich;42;42;Engagiert für eine starke Pflege – Pflegeliste;D;;35;Übrige;Autres;Altri;Others;0;48603;0.303886506
+2023;1;Zürich;43;43;Weniger ist mehr;D;;35;Übrige;Autres;Altri;Others;0;5202;0.0325251035
+2023;1;Zürich;44;44;Partei gegen Ausgrenzung – Menschenwürde für alle;D;;35;Übrige;Autres;Altri;Others;0;16658;0.1041528592
+2023;2;Bern / Berne;1;1;SVP (Frauen und Männer) // UDC (femmes et hommes);A;A1;4;SVP;UDC;UDC;SVP;8;2548538;29.271673953
+2023;2;Bern / Berne;2;2;SVP (Junge SVP) // UDC (Jeunes UDC);A;A1;4;SVP;UDC;UDC;SVP;0;138687;1.5929135236
+2023;2;Bern / Berne;3;3;SP Männer und Queer, JUSO und Gewerkschaften // Parti Socialiste, JS et Syndicats - hommes et Queer;B;B1;3;SP;PS;PS;SP;1;549725;6.3139615591
+2023;2;Bern / Berne;4;4;SP Frauen und Queer, JUSO und Gewerkschaften // Parti Socialiste, JS et Syndicats - femmes et Queer;B;B1;3;SP;PS;PS;SP;4;1178988;13.541470573
+2023;2;Bern / Berne;5;5;Jungsozialist*innen // Jeunesse socialiste;B;B1;3;SP;PS;PS;SP;0;72096;0.8280710766
+2023;2;Bern / Berne;6;6;GRÜNE // Les VERT·E·S;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;3;781767;8.9791200803
+2023;2;Bern / Berne;7;7;Junge Grüne Kanton Bern // Jeunes Vert-e-s Berne;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;94750;1.0882675114
+2023;2;Bern / Berne;8;8;Junge Alternative (Junge Grüne Stadt Bern) // Junge Alternative (Junge Grüne Stadt Bern);B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;59784;0.6866594713
+2023;2;Bern / Berne;9;9;Die Mitte Hauptliste // Liste principale du Centre;C;C1;34;Mitte;Centre;Centro;Centre;2;543544;6.2429686146
+2023;2;Bern / Berne;10;10;Die Junge Mitte // Jeunes du Centre;C;C1;34;Mitte;Centre;Centro;Centre;0;53429;0.6136680197
+2023;2;Bern / Berne;11;11;Best Agers der Mitte // Best Agers du Centre;C;C1;34;Mitte;Centre;Centro;Centre;0;23886;0.2743467839
+2023;2;Bern / Berne;12;12;Exekutiv-Liste der Mitte // Liste des exécutifs du Centre;C;C1;34;Mitte;Centre;Centro;Centre;0;27758;0.3188193096
+2023;2;Bern / Berne;13;13;Wirtschaftsliste der Mitte // Liste de l’entreprenariat du Centre;C;C1;34;Mitte;Centre;Centro;Centre;0;28890;0.3318210913
+2023;2;Bern / Berne;14;14;Landwirtschaftsliste der Mitte // Liste agricole du Centre;C;C1;34;Mitte;Centre;Centro;Centre;0;30976;0.3557802051
+2023;2;Bern / Berne;15;15;Grünliberale // Vert'libéraux;C;C2;31;GLP;PVL;PVL;GLP;3;686457;7.884420592
+2023;2;Bern / Berne;16;16;Junge Grünliberale // Jeunes Vert'libéraux;C;C2;31;GLP;PVL;PVL;GLP;0;61864;0.710549671
+2023;2;Bern / Berne;17;17;Grünliberale KMU // Vert'libéraux PME;C;C2;31;GLP;PVL;PVL;GLP;0;23989;0.2755298083
+2023;2;Bern / Berne;18;18;Grünliberale Frankophon und Frankophil // Vert’libéraux Francophones & Francophiles;C;C2;31;GLP;PVL;PVL;GLP;0;16014;0.1839315665
+2023;2;Bern / Berne;19;19;Grünliberale International // Vert’libéraux International;C;C2;31;GLP;PVL;PVL;GLP;0;26802;0.3078390062
+2023;2;Bern / Berne;20;20;Grünliberale Energie // Vert’libéraux Energie;C;C2;31;GLP;PVL;PVL;GLP;0;29391;0.3375754135
+2023;2;Bern / Berne;21;21;Grünliberale Queer & Allies // Vert'libéraux Queer & Allies;C;C2;31;GLP;PVL;PVL;GLP;0;12786;0.1468558143
+2023;2;Bern / Berne;22;22;Grünliberale Kreative // Vert’libéraux Créatives et Créatifs;C;C2;31;GLP;PVL;PVL;GLP;0;15399;0.1768678777
+2023;2;Bern / Berne;23;23;Grünliberale Tier und Natur // Vert’libéraux Animaux et Nature;C;C2;31;GLP;PVL;PVL;GLP;0;40479;0.4649285551
+2023;2;Bern / Berne;24;24;FDP.Die Liberalen Kanton Bern // PLR.Les Libéraux-Radicaux du canton de Berne;A;A2;1;FDP;PLR;PLR;FDP;1;625866;7.1884921827
+2023;2;Bern / Berne;25;25;Jungfreisinnige // Jeunes Libéraux-Radicaux;A;A2;1;FDP;PLR;PLR;FDP;0;27051;0.3106989388
+2023;2;Bern / Berne;26;26;Evangelische Volkspartei // Parti Evangélique;C;C3;7;EVP;PEV;PEV;EVP;1;267089;3.0676969009
+2023;2;Bern / Berne;27;27;Evangelische Volkspartei KMU // Parti Evangélique PME;C;C3;7;EVP;PEV;PEV;EVP;0;30774;0.3534600992
+2023;2;Bern / Berne;28;28;Evangelische Volkspartei Zukunft // Parti Evangélique Avenir;C;C3;7;EVP;PEV;PEV;EVP;0;35753;0.4106472648
+2023;2;Bern / Berne;29;29;Evangelische Volkspartei Erfahrung // Parti Evangélique Expérience;C;C3;7;EVP;PEV;PEV;EVP;0;36624;0.4206512859
+2023;2;Bern / Berne;30;30;Eidgenössisch Demokratische Union // Union Démocratique Fédérale;D;D1;16;EDU;UDF;UDF;EDU;1;291787;3.3513700513
+2023;2;Bern / Berne;31;31;Eidgenössisch Demokratische Union Plus // Union Démocratique Fédérale Plus;D;D1;16;EDU;UDF;UDF;EDU;0;22879;0.2627807113
+2023;2;Bern / Berne;32;32;Junge Eidgenössisch Demokratische Union // Jeunes Union Démocratique Fédérale;D;D1;16;EDU;UDF;UDF;EDU;0;27491;0.3157526349
+2023;2;Bern / Berne;33;33;Piratenpartei // Parti Pirate;C;;35;Übrige;Autres;Altri;Others;0;70239;0.8067421819
+2023;2;Bern / Berne;34;34;Schweizer Demokraten // Démocrates Suisses;D;;14;SD;DS;DS;SD;0;29527;0.339137465
+2023;2;Bern / Berne;35;35;JUTZIPhilipp.com // JUTZIPhilipp.com;D;;35;Übrige;Autres;Altri;Others;0;1591;0.0182737057
+2023;2;Bern / Berne;36;36;MASS-VOLL! Bewegung für Freiheit, Souveränität und Grundrechte // MASS-VOLL! Mouvement pour la liberté, la souveraineté et les droits fondamentaux;D;;35;Übrige;Autres;Altri;Others;0;44620;0.5124907268
+2023;2;Bern / Berne;37;37;Aufrecht Bern // Aufrecht Berne;D;;35;Übrige;Autres;Altri;Others;0;85971;0.9874347887
+2023;2;Bern / Berne;38;38;Bürgerliche Stadt- und Landliste // Liste Bourgeoise Ville et Campagne;D;;35;Übrige;Autres;Altri;Others;0;51983;0.5970597366
+2023;2;Bern / Berne;39;39;Los Normalos // Los Normalos;D;;35;Übrige;Autres;Altri;Others;0;11255;0.129271249
+2023;3;Luzern;1;1;Schweizerische Volkspartei (SVP);A;A1;4;SVP;UDC;UDC;SVP;2;310269;24.865541955
+2023;3;Luzern;2;2;Sozialdemokratische Partei (SP) und Gewerkschaften;B;B1;3;SP;PS;PS;SP;2;141526;11.34216016
+2023;3;Luzern;3;3;Die Mitte;C;C1;34;Mitte;Centre;Centro;Centre;3;263758;21.138062826
+2023;3;Luzern;4;4;GRÜNE;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;1;75974;6.0886994335
+2023;3;Luzern;5;5;Grünliberale Partei (GLP);B;B3;31;GLP;PVL;PVL;GLP;0;68233;5.4683211157
+2023;3;Luzern;6;6;FDP.Die Liberalen Luzern;C;C2;1;FDP;PLR;PLR;FDP;1;150828;12.087639958
+2023;3;Luzern;7;7a;Junge Grüne a;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;6466;0.5181974167
+2023;3;Luzern;8;7b;Junge Grüne b;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;3459;0.277210774
+2023;3;Luzern;9;8;SP-Second@s Plus und Migrant:innen;B;B1;3;SP;PS;PS;SP;0;5666;0.4540839102
+2023;3;Luzern;10;9;Junge Grünliberale Partei;B;B3;31;GLP;PVL;PVL;GLP;0;6063;0.4859002378
+2023;3;Luzern;11;10a;Die Junge Mitte a;C;C1;34;Mitte;Centre;Centro;Centre;0;5178;0.4149746712
+2023;3;Luzern;12;10b;Die Junge Mitte b;C;C1;34;Mitte;Centre;Centro;Centre;0;4539;0.3637640078
+2023;3;Luzern;13;11;SP 60+;B;B1;3;SP;PS;PS;SP;0;3066;0.2457150139
+2023;3;Luzern;14;12a;Jungfreisinnige a;C;C2;1;FDP;PLR;PLR;FDP;0;1961;0.1571582329
+2023;3;Luzern;15;12b;Jungfreisinnige b;C;C2;1;FDP;PLR;PLR;FDP;0;1397;0.1119582108
+2023;3;Luzern;16;13;JUSOplus-Jungsozialist*innen und junge Linke;B;B1;3;SP;PS;PS;SP;0;3619;0.2900334753
+2023;3;Luzern;17;16;GRÜNE Unternehmer*innen;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;9866;0.7906798196
+2023;3;Luzern;18;19;Junge Schweizerische Volkspartei (JSVP);A;A1;4;SVP;UDC;UDC;SVP;0;3635;0.2913157454
+2023;3;Luzern;19;22;Die Mitte 60+;C;C1;34;Mitte;Centre;Centro;Centre;0;5810;0.4656243413
+2023;3;Luzern;20;23;Evangelische Volkspartei (EVP);D;;7;EVP;PEV;PEV;EVP;0;5879;0.4711541313
+2023;3;Luzern;21;24;GRÜNE Kultur;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;5406;0.4332470205
+2023;3;Luzern;22;25;Parteilos Katja Staub;D;;35;Übrige;Autres;Altri;Others;0;2783;0.2230348609
+2023;3;Luzern;23;26;Aktive Senioren Luzern;A;;35;Übrige;Autres;Altri;Others;0;2424;0.1942639249
+2023;3;Luzern;24;27;Die Mitte Frauen;C;C1;34;Mitte;Centre;Centro;Centre;0;15911;1.2751375034
+2023;3;Luzern;25;28;Klimaschutz (Die Mitte);C;C1;34;Mitte;Centre;Centro;Centre;0;10985;0.8803585868
+2023;3;Luzern;26;29;Landwirtschaft (Die Mitte);C;C1;34;Mitte;Centre;Centro;Centre;0;11144;0.8931011463
+2023;3;Luzern;27;30;Wirtschaft und Gewerbe (Die Mitte);C;C1;34;Mitte;Centre;Centro;Centre;0;7699;0.6170123587
+2023;3;Luzern;28;31;Gesundheit und Soziales (Die Mitte);C;C1;34;Mitte;Centre;Centro;Centre;0;8822;0.7070116935
+2023;3;Luzern;29;32;Bildung und Kultur (Die Mitte);C;C1;34;Mitte;Centre;Centro;Centre;0;8510;0.6820074259
+2023;3;Luzern;30;33;Christlich-Soziale (Die Mitte);C;C1;34;Mitte;Centre;Centro;Centre;0;5805;0.4652236319
+2023;3;Luzern;31;34;FDP.Generationen;C;C2;1;FDP;PLR;PLR;FDP;0;2570;0.2059646398
+2023;3;Luzern;32;35;FDP.Sozial-liberal;C;C2;1;FDP;PLR;PLR;FDP;0;4824;0.3866044445
+2023;3;Luzern;33;36;FDP.Wirtschaft und Bildung;C;C2;1;FDP;PLR;PLR;FDP;0;8113;0.6501910983
+2023;3;Luzern;34;37;FDP.Umwelt und Energie;C;C2;1;FDP;PLR;PLR;FDP;0;4409;0.353345563
+2023;3;Luzern;35;38;FDP.Frauen Stadt-Land;C;C2;1;FDP;PLR;PLR;FDP;0;5325;0.426755528
+2023;3;Luzern;36;39;FDP.Kultur und Sport;C;C2;1;FDP;PLR;PLR;FDP;0;2581;0.2068462005
+2023;3;Luzern;37;40;FDP.Gemeinden;C;C2;1;FDP;PLR;PLR;FDP;0;5325;0.426755528
+2023;3;Luzern;38;41;FDP.Landwirtschaft;C;C2;1;FDP;PLR;PLR;FDP;0;5121;0.4104065838
+2023;3;Luzern;39;42;MASS-VOLL! - Freiheit, Souveränität & Grundrechte;A;;35;Übrige;Autres;Altri;Others;0;14045;1.1255927494
+2023;3;Luzern;40;43;Für eine produzierende Landwirtschaft;A;;35;Übrige;Autres;Altri;Others;0;6287;0.5038520196
+2023;3;Luzern;41;44;SVP International;A;A1;4;SVP;UDC;UDC;SVP;0;1076;0.0862326663
+2023;3;Luzern;42;45;senior GLP;B;B3;31;GLP;PVL;PVL;GLP;0;3791;0.3038178792
+2023;3;Luzern;43;46;GLP Unternehmerinnen und Unternehmer;B;B3;31;GLP;PVL;PVL;GLP;0;2225;0.1783156901
+2023;3;Luzern;44;47;GLP International;B;B3;31;GLP;PVL;PVL;GLP;0;1285;0.1029823199
+2023;3;Luzern;45;48;SP - Pflege - Betreuung - Carearbeit;B;B1;3;SP;PS;PS;SP;0;8792;0.704607437
+2023;3;Luzern;46;49;SVP Gewerbe;A;A1;4;SVP;UDC;UDC;SVP;0;6676;0.5350272122
+2023;3;Luzern;47;50;SP - Kultur;B;B1;3;SP;PS;PS;SP;0;7659;0.6138066834
+2023;3;Luzern;48;51;Schweizer Demokraten (SD);;;14;SD;DS;DS;SD;0;1002;0.080302167
+2023;4;Uri;1;1;Claudia Brunner (Schweizerische Volkspartei);;;4;SVP;UDC;UDC;SVP;0;4694;35.341063093
+2023;4;Uri;2;2;Simon Stadler (Die Mitte);;;34;Mitte;Centre;Centro;Centre;1;8283;62.362595995
+2023;4;Uri;99;99;Vereinzelte / Autres / Altri;;;35;Übrige;Autres;Altri;Others;0;305;2.2963409125
+2023;5;Schwyz;1;1;Schweizerische Volkspartei (SVP);A;A1;4;SVP;UDC;UDC;SVP;2;80930;34.812195668
+2023;5;Schwyz;2;2;FDP.Die Liberalen Kanton Schwyz;D;;1;FDP;PLR;PLR;FDP;1;38383;16.510521516
+2023;5;Schwyz;3;3;Die Mitte Schwyz, Freiheit.Solidarität.Verantwortung.;C;C1;34;Mitte;Centre;Centro;Centre;1;25912;11.146096801
+2023;5;Schwyz;4;4;Die Mitte - Innerschwyz;C;C1;34;Mitte;Centre;Centro;Centre;0;6287;2.7043651818
+2023;5;Schwyz;5;5;Die Mitte - Ausserschwyz;C;C1;34;Mitte;Centre;Centro;Centre;0;5535;2.3808909307
+2023;5;Schwyz;6;6;Junge Schweizerische Volkspartei (JSVP);A;A1;4;SVP;UDC;UDC;SVP;0;2425;1.0431184294
+2023;5;Schwyz;7;7;Die Junge Mitte - Ruggewind;C;C1;34;Mitte;Centre;Centro;Centre;0;1652;0.7106109878
+2023;5;Schwyz;8;8;Die Junge Mitte - Ufwind;C;C1;34;Mitte;Centre;Centro;Centre;0;1458;0.6271615134
+2023;5;Schwyz;9;9;Sozialdemokratische Partei (SP) Kanton Schwyz;B;;3;SP;PS;PS;SP;0;21151;9.0981434643
+2023;5;Schwyz;10;10;JungsozialistInnen (JUSO);B;;3;SP;PS;PS;SP;0;522;0.2245393073
+2023;5;Schwyz;11;11;Liste für die Vielfalt;B;;3;SP;PS;PS;SP;0;1372;0.5901684475
+2023;5;Schwyz;12;12;JUSO Frauen;B;;3;SP;PS;PS;SP;0;574;0.2469072076
+2023;5;Schwyz;13;13;Freie Liste;A;;35;Übrige;Autres;Altri;Others;0;20784;8.9402777061
+2023;5;Schwyz;14;14;Schwyzer Gesundheits- und Pflegepersonal;B;;3;SP;PS;PS;SP;0;1754;0.7544864846
+2023;5;Schwyz;15;15;FDP.Die Liberalen – Schwyzer Gewerbe;D;;1;FDP;PLR;PLR;FDP;0;1710;0.7355597997
+2023;5;Schwyz;16;16;FDP.Die Liberalen – Gesunde Schwyzer Finanzen;D;;1;FDP;PLR;PLR;FDP;0;1644;0.7071697724
+2023;5;Schwyz;17;17;FDP.Die Liberalen – Innovation + Nachhaltigkeit;D;;1;FDP;PLR;PLR;FDP;0;1276;0.5488738622
+2023;5;Schwyz;18;18;FDP.Die Liberalen – Boomers für die Jugend;D;;1;FDP;PLR;PLR;FDP;0;438;0.1884065452
+2023;5;Schwyz;19;19;GLP Hauptliste;C;C2;31;GLP;PVL;PVL;GLP;0;5325;2.2905590254
+2023;5;Schwyz;20;20;JGLP Liste;C;C2;31;GLP;PVL;PVL;GLP;0;1104;0.4748877303
+2023;5;Schwyz;21;21;GLP Wirtschaftsliste;C;C2;31;GLP;PVL;PVL;GLP;0;1262;0.5428517352
+2023;5;Schwyz;22;22;Evangelische Volkspartei Kanton Schwyz;C;;7;EVP;PEV;PEV;EVP;0;1048;0.4507992223
+2023;5;Schwyz;23;23;Grüne Schwyz - Für eine lebenswerte Zukunft;B;;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;5586;2.4028286791
+2023;5;Schwyz;24;24;Junge Grüne Schwyz;B;;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;785;0.3376692648
+2023;5;Schwyz;25;25;FDP.Die Liberalen – Frauen Schwyz;D;;1;FDP;PLR;PLR;FDP;0;1609;0.6921144548
+2023;5;Schwyz;26;26;FDP.Die Liberalen – Jungfreisinnige;D;;1;FDP;PLR;PLR;FDP;0;606;0.2606720694
+2023;5;Schwyz;27;27;MASS-VOLL! Bewegung für Freiheit, Souveränität & Grundrechte;;;35;Übrige;Autres;Altri;Others;0;1344;0.5781241935
+2023;6;Obwalden;1;1;FDP.Die Liberalen Obwalden;;;1;FDP;PLR;PLR;FDP;0;7487;47.654509579
+2023;6;Obwalden;2;2;SVP Obwalden;;;4;SVP;UDC;UDC;SVP;1;8224;52.345490421
+2023;7;Nidwalden;1;1;SVP Nidwalden;;;4;SVP;UDC;UDC;SVP;0;7057;39.867804079
+2023;7;Nidwalden;2;2;Die Mitte Nidwalden;;;34;Mitte;Centre;Centro;Centre;1;8026;45.342071069
+2023;7;Nidwalden;3;3;FDP.Die Liberalen Nidwalden;;;1;FDP;PLR;PLR;FDP;0;2618;14.790124852
+2023;8;Glarus;1;1;Jürg Rückmar (parteilos);;;35;Übrige;Autres;Altri;Others;0;164;1.2964426877
+2023;8;Glarus;2;2;Markus Schnyder (Schweizerische Volkspartei);;;4;SVP;UDC;UDC;SVP;1;5388;42.592885375
+2023;8;Glarus;3;3;Sabine Steinmann (Sozialdemokratische Partei der Schweiz);;;3;SP;PS;PS;SP;0;2960;23.399209486
+2023;8;Glarus;4;4;Andrea Trummer (Die Mitte);;;34;Mitte;Centre;Centro;Centre;0;3951;31.233201581
+2023;8;Glarus;99;99;Vereinzelte / Autres / Altri;;;35;Übrige;Autres;Altri;Others;0;187;1.4782608696
+2023;9;Zug;1;1;Alternative – die Grünen (Stammliste);A;A1;13;GRÜNE;VERT-E-S;VERDI;GREENS;1;15343;12.566547087
+2023;9;Zug;2;2;Alternative – die Grünen - Berg;A;A1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;705;0.577423952
+2023;9;Zug;3;3;Alternative – die Grünen - Ennetsee;A;A1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;741;0.6069094304
+2023;9;Zug;4;4;Alternative – die Grünen - Junge Alternative a;A;A1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;794;0.650318607
+2023;9;Zug;5;5;Alternative – die Grünen - Junge Alternative b;A;A1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;302;0.2473504021
+2023;9;Zug;6;6;Alternative – die Grünen - Nachhaltig Grün;A;A1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;936;0.7666224384
+2023;9;Zug;7;7;Alternative – die Grünen - Urban;A;A1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;1007;0.8247743542
+2023;9;Zug;8;8;aufrecht-zug;;;35;Übrige;Autres;Altri;Others;0;2247;1.8403852769
+2023;9;Zug;9;9;Christlich-Soziale Partei (CSP);A;;35;Übrige;Autres;Altri;Others;0;1381;1.1310957131
+2023;9;Zug;10;10;Die Mitte (Stammliste);B;B1;34;Mitte;Centre;Centro;Centre;1;25269;20.696348715
+2023;9;Zug;11;11;Die Mitte - AWG;B;B1;34;Mitte;Centre;Centro;Centre;0;1848;1.5135878913
+2023;9;Zug;12;12;Die Mitte - Die Junge Mitte;B;B1;34;Mitte;Centre;Centro;Centre;0;1353;1.1081625633
+2023;9;Zug;13;13;Die Mitte - Stadt und Land Zug;B;B1;34;Mitte;Centre;Centro;Centre;0;1978;1.62006323
+2023;9;Zug;14;14;EVP - Evangelische Volkspartei;A;;7;EVP;PEV;PEV;EVP;0;629;0.515176831
+2023;9;Zug;15;15;FDP - Fortschritt;C;C1;1;FDP;PLR;PLR;FDP;0;8129;6.6579848314
+2023;9;Zug;16;16;FDP - Freisinn;C;C1;1;FDP;PLR;PLR;FDP;0;7052;5.7758776025
+2023;9;Zug;17;17;FDP - Jungfreisinnige (Stammliste);C;C1;1;FDP;PLR;PLR;FDP;0;645;0.528281488
+2023;9;Zug;18;18;GLP – Grünliberale Partei (Stammliste);B;B2;31;GLP;PVL;PVL;GLP;0;4658;3.8150932888
+2023;9;Zug;19;19;GLP – International;B;B2;31;GLP;PVL;PVL;GLP;0;957;0.7838223009
+2023;9;Zug;20;20;GLP – Junge Grünliberale;B;B2;31;GLP;PVL;PVL;GLP;0;611;0.5004340918
+2023;9;Zug;21;21;GLP – Oldies for Future;B;B2;31;GLP;PVL;PVL;GLP;0;484;0.3964158763
+2023;9;Zug;22;22;GLP – Start-up;B;B2;31;GLP;PVL;PVL;GLP;0;859;0.7035562763
+2023;9;Zug;23;23;PARAT;;;35;Übrige;Autres;Altri;Others;0;450;0.36856848
+2023;9;Zug;24;24;Sozialdemokratische Partei (SP) - SP Frauen;A;A2;3;SP;PS;PS;SP;0;1871;1.5324258358
+2023;9;Zug;25;25;Sozialdemokratische Partei (SP) - SP Jung(s);A;A2;3;SP;PS;PS;SP;0;1154;0.945173391
+2023;9;Zug;26;26;Sozialdemokratische Partei (SP) - SP Juso;A;A2;3;SP;PS;PS;SP;0;452;0.3702065622
+2023;9;Zug;27;27;Sozialdemokratische Partei (SP) - SP Kanton Zug (Stammliste);A;A2;3;SP;PS;PS;SP;0;2817;2.3072386849
+2023;9;Zug;28;28;SVP - Die Schweizerische Volkspartei (Stammliste);C;C2;4;SVP;UDC;UDC;SVP;1;30966;25.362425672
+2023;9;Zug;29;29;SVP - Für einen dynamischen Ennetsee!;C;C2;4;SVP;UDC;UDC;SVP;0;1413;1.1573050273
+2023;9;Zug;30;30;SVP - Für eine starke Stadt Zug!;C;C2;4;SVP;UDC;UDC;SVP;0;2742;2.2458106049
+2023;9;Zug;31;31;SVP - Für ein lebenswertes Baar!;C;C2;4;SVP;UDC;UDC;SVP;0;493;0.4037872459
+2023;9;Zug;32;32;SVP - Für unser schönes Ägerital!;C;C2;4;SVP;UDC;UDC;SVP;0;803;0.6576899766
+2023;9;Zug;33;33;SVP - Junge Schweizerische Volkspartei;C;C2;4;SVP;UDC;UDC;SVP;0;501;0.4103395744
+2023;9;Zug;34;34;Zuger Gewerkschaftsbund;A;;35;Übrige;Autres;Altri;Others;0;504;0.4127966976
+2023;10;Fribourg / Freiburg;1;1;Le Centre Fribourg (Le Centre) // Die Mitte Freiburg (Die Mitte);C;C2;34;Mitte;Centre;Centro;Centre;2;108580;16.315429636
+2023;10;Fribourg / Freiburg;2;2;Parti socialiste fribourgeois (PS) // Sozialdemokratische Partei Freiburg (SP);D;D1;3;SP;PS;PS;SP;1;128637;19.329231185
+2023;10;Fribourg / Freiburg;3;3;PLR.Les Libéraux-Radicaux (PLR) // FDP. Die Liberalen (FDP);B;;1;FDP;PLR;PLR;FDP;1;81735;12.281650776
+2023;10;Fribourg / Freiburg;4;4;Centre Gauche-PCS Fribourg (CG-PCS) // Mitte Links-CSP Freiburg (ML-CSP);D;;8;CSP;PCS;PCS;CSP;0;16526;2.4832270231
+2023;10;Fribourg / Freiburg;5;5;Union Démocratique du Centre (UDC) // Schweizerische Volkspartei (SVP);A;A1;4;SVP;UDC;UDC;SVP;2;158873;23.872547915
+2023;10;Fribourg / Freiburg;6;6;Parti vert'libéral (PVL) // Grünliberale Partei (GLP);C;C1;31;GLP;PVL;PVL;GLP;0;20032;3.0100450034
+2023;10;Fribourg / Freiburg;7;7;Les VERT-E-S (Les VERT-E-S) // GRÜNE (GRÜNE);D;D2;13;GRÜNE;VERT-E-S;VERDI;GREENS;1;65696;9.8716012652
+2023;10;Fribourg / Freiburg;8;8;Union Démocratique Fédérale (UDF) // Eidgenössisch-Demokratische Union (EDU);A;;16;EDU;UDF;UDF;EDU;0;7401;1.112087813
+2023;10;Fribourg / Freiburg;9;9;Jeunes UDC Gruyère (Jeunes UDC Gruyère) // Junge SVP Gruyère (Junge SVP Gruyère);A;A1;4;SVP;UDC;UDC;SVP;0;4560;0.6851939505
+2023;10;Fribourg / Freiburg;10;10;Jeunes UDC Singine-Lac (Jeunes UDC Singine-Lac) // Junge SVP Sense-See (Junge SVP Sense-See);A;A1;4;SVP;UDC;UDC;SVP;0;4504;0.6767792879
+2023;10;Fribourg / Freiburg;11;11;Jeunes UDC Centre-Ouest (Jeunes UDC Centre-Ouest) // Junge SVP Zentrum-West (Junge SVP Zentrum-West);A;A1;4;SVP;UDC;UDC;SVP;0;3790;0.5694923404
+2023;10;Fribourg / Freiburg;12;12;Parti Evangélique (PEV) // Evangelische Volkspartei (EVP);C;;7;EVP;PEV;PEV;EVP;0;4796;0.7206557426
+2023;10;Fribourg / Freiburg;13;13;Jeunes Libéraux-Radicaux Fribourg (Jeunes PLR) // Jungfreisinnige Freiburg (Junge FDP);B;;1;FDP;PLR;PLR;FDP;0;6748;1.0139668372
+2023;10;Fribourg / Freiburg;14;14;Jeunes vert'libéraux (Jeunes vert'libéraux) // Junge Grünliberale Partei (Junge Grünliberale);C;C1;31;GLP;PVL;PVL;GLP;0;4612;0.6930075657
+2023;10;Fribourg / Freiburg;15;15;Jeunes Vert-e-x-s (Jeunes Vert-e-x-s) // Junge Grüne (Junge Grüne);D;D2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;13058;1.9621189923
+2023;10;Fribourg / Freiburg;16;16;Jeunesse socialiste fribourgeoise (JSF) // Jungsozialist-innen Kanton Freiburg (JUSO);D;D1;3;SP;PS;PS;SP;0;8321;1.2503286978
+2023;10;Fribourg / Freiburg;17;17;Génération Le Centre - Deutschfreiburg (Génération Centre - Deutschfreiburg) // Generation Die Mitte - Deutschfreiburg (Generation Die Mitte - Deutschfreiburg);C;C2;34;Mitte;Centre;Centro;Centre;0;7546;1.1338757785
+2023;10;Fribourg / Freiburg;18;18;Génération Le Centre - Fribourg-Ville (Génération Centre - Fribourg-Ville) // Generation Die Mitte - Freiburg-Stadt (Generation Die Mitte - Freiburg-Stadt);C;C2;34;Mitte;Centre;Centro;Centre;0;3392;0.5096881316
+2023;10;Fribourg / Freiburg;19;19;Génération Le Centre - Sarine-Campagne et Broye (Génération Centre - Sarine-Campagne et Broye) // Generation Die Mitte - Saane-Land und Broye (Generation Die Mitte - Saane-Land und Broye);C;C2;34;Mitte;Centre;Centro;Centre;0;7402;1.1122380748
+2023;10;Fribourg / Freiburg;20;20;Génération Le Centre - Sud (Génération Centre - Sud) // Generation Die Mitte - Süden (Generation Die Mitte - Süden);C;C2;34;Mitte;Centre;Centro;Centre;0;5443;0.8178751474
+2023;10;Fribourg / Freiburg;21;21;Le Pacte Citoyen (Pacte Citoyen) // Der Bürgerpakt (Bürgerpakt);;;35;Übrige;Autres;Altri;Others;0;2542;0.381965575
+2023;10;Fribourg / Freiburg;22;22;Au service du citoyen (Service Citoyen) // Im Dienst der Bürgerinnen und Bürger (Dienst der Bürger);;;35;Übrige;Autres;Altri;Others;0;1311;0.1969932608
+2023;11;Solothurn;1;1;FDP.Die Liberalen West;A;;1;FDP;PLR;PLR;FDP;1;43146;8.4668066485
+2023;11;Solothurn;2;2;FDP.Die Liberalen Ost;A;;1;FDP;PLR;PLR;FDP;0;40748;7.9962322652
+2023;11;Solothurn;3;3;Jungfreisinnige Kanton Solothurn «wähl jung»;A;;1;FDP;PLR;PLR;FDP;0;2293;0.4499695834
+2023;11;Solothurn;4;4;Jungfreisinnige Kanton Solothurn «denk neu»;A;;1;FDP;PLR;PLR;FDP;0;2443;0.4794050119
+2023;11;Solothurn;5;5;SVP Kanton Solothurn;B;B1;4;SVP;UDC;UDC;SVP;2;119373;23.425302694
+2023;11;Solothurn;6;6;SVP Gewerbe;B;B1;4;SVP;UDC;UDC;SVP;0;7164;1.4058360643
+2023;11;Solothurn;7;7;SVP - Keine 10 Millionen Schweiz!;B;B1;4;SVP;UDC;UDC;SVP;0;17503;3.4347220314
+2023;11;Solothurn;8;8;JSVP;B;B1;4;SVP;UDC;UDC;SVP;0;2329;0.4570340862
+2023;11;Solothurn;9;9;Die Mitte Kanton Solothurn;C;C1;34;Mitte;Centre;Centro;Centre;1;36192;7.1021801841
+2023;11;Solothurn;10;10;Die Junge Mitte - Aufbruch;C;C1;34;Mitte;Centre;Centro;Centre;0;4588;0.9003316392
+2023;11;Solothurn;11;11;Die Junge Mitte - Zukunft;C;C1;34;Mitte;Centre;Centro;Centre;0;4136;0.8116328813
+2023;11;Solothurn;12;12;Die Mitte Region Solothurn;C;C1;34;Mitte;Centre;Centro;Centre;0;13819;2.7117879079
+2023;11;Solothurn;13;13;Die Mitte Thal-Gäu;C;C1;34;Mitte;Centre;Centro;Centre;0;10629;2.0857944622
+2023;11;Solothurn;14;14;Die Mitte Olten-Gösgen;C;C1;34;Mitte;Centre;Centro;Centre;0;11648;2.2857591397
+2023;11;Solothurn;15;15;Die Mitte Dorneck-Thierstein;C;C1;34;Mitte;Centre;Centro;Centre;0;9978;1.9580447026
+2023;11;Solothurn;16;16;GRÜNE;D;D1;13;GRÜNE;VERT-E-S;VERDI;GREENS;1;28925;5.6761317922
+2023;11;Solothurn;17;17;GRÜNE Energie & Kreislaufwirtschaft;D;D1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;7054;1.3842500834
+2023;11;Solothurn;18;18;GRÜNE Bildung & Soziales;D;D1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;6245;1.2254950058
+2023;11;Solothurn;19;19;Junge Grüne Solothurn;D;D1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;4914;0.9643046371
+2023;11;Solothurn;20;20;Sozialdemokratische Partei (SP) Liste West;D;D2;3;SP;PS;PS;SP;1;51433;10.093015954
+2023;11;Solothurn;21;21;Sozialdemokratische Partei (SP) Liste Ost;D;D2;3;SP;PS;PS;SP;0;27382;5.3733393512
+2023;11;Solothurn;22;22;Junge SP Region Olten;D;D2;3;SP;PS;PS;SP;0;3711;0.7282325006
+2023;11;Solothurn;23;23;Grünliberale Ost;C;C2;31;GLP;PVL;PVL;GLP;0;14181;2.7828254087
+2023;11;Solothurn;24;24;Grünliberale West;C;C2;31;GLP;PVL;PVL;GLP;0;13199;2.5901214702
+2023;11;Solothurn;25;25;Junge Grünliberale;C;C2;31;GLP;PVL;PVL;GLP;0;3337;0.6548401656
+2023;11;Solothurn;26;26;JUSO Klima und Feminismus;D;D2;3;SP;PS;PS;SP;0;3387;0.6646519751
+2023;11;Solothurn;27;27;JUSO Gewerkschaften;D;D2;3;SP;PS;PS;SP;0;1932;0.3791283188
+2023;11;Solothurn;28;28;EVP;C;;7;EVP;PEV;PEV;EVP;0;7542;1.4800133441
+2023;11;Solothurn;29;29;MASS-VOLL! Bewegung für Freiheit, Souveränität & Grundrechte;B;;35;Übrige;Autres;Altri;Others;0;10359;2.0328106909
+2023;12;Basel-Stadt;1;1;FDP.Die Liberalen Basel-Stadt;A;A1;1;FDP;PLR;PLR;FDP;0;13489;6.0038099647
+2023;12;Basel-Stadt;2;3;LDP Liberal-Demokratische Partei Basel-Stadt;A;A2;5;LPS;PL;PLS;LPS;1;21948;9.7688206023
+2023;12;Basel-Stadt;3;4;Evangelische Volkspartei Basel-Stadt (EVP);A;;7;EVP;PEV;PEV;EVP;0;4946;2.2014118234
+2023;12;Basel-Stadt;4;5;Sozialdemokratische Partei Basel-Stadt (SP);B;B1;3;SP;PS;PS;SP;1;67502;30.044419915
+2023;12;Basel-Stadt;5;6;Jungfreisinnige Basel-Stadt;A;A1;1;FDP;PLR;PLR;FDP;0;742;0.3302562824
+2023;12;Basel-Stadt;6;7;Die Mitte Basel-Stadt;A;A3;34;Mitte;Centre;Centro;Centre;0;10674;4.7508835023
+2023;12;Basel-Stadt;7;8;Bündnis GRÜNE BastA!;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;1;31227;13.89880449
+2023;12;Basel-Stadt;8;9;Eidgenössisch Demokratische Union Basel-Stadt (EDU);C;;16;EDU;UDF;UDF;EDU;0;946;0.4210545056
+2023;12;Basel-Stadt;9;10;GLP - Grünliberale Partei Basel-Stadt;A;A4;31;GLP;PVL;PVL;GLP;1;14280;6.3558756242
+2023;12;Basel-Stadt;10;11;Partei der Arbeit (PdA) Basel;;;35;Übrige;Autres;Altri;Others;0;1933;0.8603576738
+2023;12;Basel-Stadt;11;12;Schweizerische Volkspartei Basel-Stadt (SVP);C;C1;4;SVP;UDC;UDC;SVP;0;27740;12.346777998
+2023;12;Basel-Stadt;12;14;Volks-Aktion gegen zuviele Ausländer und Asylanten in unserer Heimat (VA) - Liste Ausländerstopp;;;35;Übrige;Autres;Altri;Others;0;1690;0.7522009667
+2023;12;Basel-Stadt;13;17;Bündnis: BastA! radikal menschlich;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;3285;1.4621184472
+2023;12;Basel-Stadt;14;18;Junge SVP Basel-Stadt (JSVP);C;C1;4;SVP;UDC;UDC;SVP;0;938;0.417493791
+2023;12;Basel-Stadt;15;20;JUSO Basel-Stadt;B;B1;3;SP;PS;PS;SP;0;1925;0.8567969591
+2023;12;Basel-Stadt;16;21;junges grünes bündnis;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;2356;1.0486304601
+2023;12;Basel-Stadt;17;22;Die Junge Mitte Basel-Stadt;A;A3;34;Mitte;Centre;Centro;Centre;0;809;0.3600772675
+2023;12;Basel-Stadt;18;23;Jungliberale;A;A2;5;LPS;PL;PLS;LPS;0;569;0.2532558284
+2023;12;Basel-Stadt;19;24;Sozialdemokratische Partei Basel-Stadt 60+ (SP 60+);B;B1;3;SP;PS;PS;SP;0;2024;0.9008608028
+2023;12;Basel-Stadt;20;25;GLP - Junge Grünliberale;A;A4;31;GLP;PVL;PVL;GLP;0;1859;0.8274210634
+2023;12;Basel-Stadt;21;26;FDP PLUS;A;A1;1;FDP;PLR;PLR;FDP;0;1285;0.5719397883
+2023;12;Basel-Stadt;22;27;Bündnis: BastA! junge Alternative!;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;1615;0.718819267
+2023;12;Basel-Stadt;23;28;MASS-VOLL! Bewegung für Freiheit, Souveränität und Grundrechte;;;35;Übrige;Autres;Altri;Others;0;2163;0.9627282196
+2023;12;Basel-Stadt;24;30;SVP Gewerbe-Liste;C;C1;4;SVP;UDC;UDC;SVP;0;1054;0.4691241532
+2023;12;Basel-Stadt;25;31;SVP 60+;C;C1;4;SVP;UDC;UDC;SVP;0;922;0.4103723617
+2023;12;Basel-Stadt;26;32;GLP - Klima & Umwelt;A;A4;31;GLP;PVL;PVL;GLP;0;1599;0.7116978378
+2023;12;Basel-Stadt;27;33;GLP - Bildung;A;A4;31;GLP;PVL;PVL;GLP;0;1077;0.4793612078
+2023;12;Basel-Stadt;28;34;Gewerbe LDP;A;A2;5;LPS;PL;PLS;LPS;0;701;0.3120076199
+2023;12;Basel-Stadt;29;35;GLP - Regio & Europa;A;A4;31;GLP;PVL;PVL;GLP;0;904;0.4023607538
+2023;12;Basel-Stadt;30;36;Die Mitte Basel-Stadt 60+;A;A3;34;Mitte;Centre;Centro;Centre;0;1648;0.7335072149
+2023;12;Basel-Stadt;31;37;GLP - KMU;A;A4;31;GLP;PVL;PVL;GLP;0;400;0.1780357318
+2023;12;Basel-Stadt;32;38;GLP - International;A;A4;31;GLP;PVL;PVL;GLP;0;424;0.1887178757
+2023;13;Basel-Landschaft;1;1;FDP.Die Liberalen Baselland;A;A1;1;FDP;PLR;PLR;FDP;1;79911;13.509273457
+2023;13;Basel-Landschaft;2;2;Sozialdemokratische Partei und Gewerkschaften;B;B1;3;SP;PS;PS;SP;2;138790;23.463003379
+2023;13;Basel-Landschaft;3;3;Schweizerische Volkspartei Baselland;A;A2;4;SVP;UDC;UDC;SVP;2;166632;28.16980459
+2023;13;Basel-Landschaft;4;4;Evangelische Volkspartei;C;C1;7;EVP;PEV;PEV;EVP;0;11554;1.9532498094
+2023;13;Basel-Landschaft;5;5;Die Mitte Basel-Landschaft;C;C2;34;Mitte;Centre;Centro;Centre;1;52082;8.8046699474
+2023;13;Basel-Landschaft;6;6;Jungfreisinnige Baselland;A;A1;1;FDP;PLR;PLR;FDP;0;4252;0.7188175688
+2023;13;Basel-Landschaft;7;7;Grüne Baselland;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;1;49285;8.3318259352
+2023;13;Basel-Landschaft;8;8;Aufrecht Baselland;D;;35;Übrige;Autres;Altri;Others;0;8894;1.5035661939
+2023;13;Basel-Landschaft;9;11;Grünliberale Partei Basel-Landschaft;C;C3;31;GLP;PVL;PVL;GLP;0;27168;4.5928588213
+2023;13;Basel-Landschaft;10;12;Junge Grünliberale Partei Basel-Landschaft;C;C3;31;GLP;PVL;PVL;GLP;0;2774;0.4689557704
+2023;13;Basel-Landschaft;11;13;Christ-und-Politik.CH;;;35;Übrige;Autres;Altri;Others;0;251;0.0424325517
+2023;13;Basel-Landschaft;12;14;Eidgenössisch-Demokratische Union;D;;16;EDU;UDF;UDF;EDU;0;3083;0.5211934536
+2023;13;Basel-Landschaft;13;16;Grünliberale Partei - Pflege und Gesundheit;C;C3;31;GLP;PVL;PVL;GLP;0;6896;1.1657963204
+2023;13;Basel-Landschaft;14;17;Grünliberale Partei - KMU und Wirtschaft;C;C3;31;GLP;PVL;PVL;GLP;0;2506;0.4236493009
+2023;13;Basel-Landschaft;15;18;Grünliberale Partei - Digitalisierung;C;C3;31;GLP;PVL;PVL;GLP;0;1888;0.3191739346
+2023;13;Basel-Landschaft;16;22;Jungsozialist*innen Landkinder;B;B1;3;SP;PS;PS;SP;0;1863;0.3149475848
+2023;13;Basel-Landschaft;17;23;Jungsozialist*innen Agglokinder;B;B1;3;SP;PS;PS;SP;0;1594;0.2694720613
+2023;13;Basel-Landschaft;18;24;Sozialdemokratische Partei 60+;B;B1;3;SP;PS;PS;SP;0;3820;0.6457862448
+2023;13;Basel-Landschaft;19;33;Junge SVP Baselland;A;A2;4;SVP;UDC;UDC;SVP;0;4313;0.7291298622
+2023;13;Basel-Landschaft;20;44;Junge Evangelische Volkspartei;C;C1;7;EVP;PEV;PEV;EVP;0;3533;0.5972677494
+2023;13;Basel-Landschaft;21;55;Die Junge Mitte Basel-Landschaft;C;C2;34;Mitte;Centre;Centro;Centre;0;3047;0.5151075099
+2023;13;Basel-Landschaft;22;56;Die Mitte Bildung und Gesundheit;C;C2;34;Mitte;Centre;Centro;Centre;0;1677;0.2835035425
+2023;13;Basel-Landschaft;23;57;Die Mitte Oberes Baselbiet;C;C2;34;Mitte;Centre;Centro;Centre;0;2500;0.4226349769
+2023;13;Basel-Landschaft;24;58;Die Mitte Unteres Baselbiet;C;C2;34;Mitte;Centre;Centro;Centre;0;3342;0.5649784372
+2023;13;Basel-Landschaft;25;70;Grüne Panther;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;2357;0.3984602563
+2023;13;Basel-Landschaft;26;71;Grüne Gesundheit und Soziales;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;3110;0.5257579113
+2023;13;Basel-Landschaft;27;77;Junge Grüne;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;4405;0.7446828294
+2023;14;Schaffhausen;1;1;Schweizerische Volkspartei (SVP);A;A1;4;SVP;UDC;UDC;SVP;1;21425;32.958496139
+2023;14;Schaffhausen;2;2;Sozialdemokratische Partei (SP);B;B1;3;SP;PS;PS;SP;1;17316;26.63754115
+2023;14;Schaffhausen;3;3;FDP.Die Liberalen - frei und progressiv (Stammliste);A;A2;1;FDP;PLR;PLR;FDP;0;3661;5.631787835
+2023;14;Schaffhausen;4;4;Grünliberale Partei (GLP);C;C1;31;GLP;PVL;PVL;GLP;0;3511;5.401039904
+2023;14;Schaffhausen;5;6;Grüne Partei Schaffhausen;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;1946;2.9935698243
+2023;14;Schaffhausen;6;7;Junge Grüne;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;1163;1.7890656247
+2023;14;Schaffhausen;7;8;Eidgenössisch-Demokratische Union (EDU);A;;16;EDU;UDF;UDF;EDU;0;1117;1.7183029259
+2023;14;Schaffhausen;8;9;Die Mitte Schaffhausen;C;;34;Mitte;Centre;Centro;Centre;0;1682;2.5874534658
+2023;14;Schaffhausen;9;10;Evangelische Volkspartei (EVP);C;;7;EVP;PEV;PEV;EVP;0;1605;2.4690028613
+2023;14;Schaffhausen;10;11;Junge SVP;A;A1;4;SVP;UDC;UDC;SVP;0;861;1.3244931237
+2023;14;Schaffhausen;11;12;SVP AGRO;A;A1;4;SVP;UDC;UDC;SVP;0;2126;3.2704673415
+2023;14;Schaffhausen;12;13;SVP KMU;A;A1;4;SVP;UDC;UDC;SVP;0;764;1.1752761284
+2023;14;Schaffhausen;13;15;Jungfreisinnige Schaffhausen;A;A2;1;FDP;PLR;PLR;FDP;0;101;0.1553702735
+2023;14;Schaffhausen;14;16;Junge GLP;C;C1;31;GLP;PVL;PVL;GLP;0;896;1.3783343076
+2023;14;Schaffhausen;15;17;MASS-VOLL! Bewegung für Freiheit, Souveränität und Grundrechte;;;35;Übrige;Autres;Altri;Others;0;1932;2.9720333508
+2023;14;Schaffhausen;16;18;SVP International;A;A1;4;SVP;UDC;UDC;SVP;0;223;0.3430452574
+2023;14;Schaffhausen;17;19;Jungsozialistische Partei (JUSO);B;B1;3;SP;PS;PS;SP;0;506;0.7783896871
+2023;14;Schaffhausen;18;20;FDP.Die Liberalen - dynamisch & Lösungsorientiert;A;A2;1;FDP;PLR;PLR;FDP;0;923;1.4198689352
+2023;14;Schaffhausen;19;21;FDP.Die Liberalen - engagiert für Stadt und Land;A;A2;1;FDP;PLR;PLR;FDP;0;956;1.47063348
+2023;14;Schaffhausen;20;22;FDP.Die Liberalen - eigenverantwortlich und klimafreundlich;A;A2;1;FDP;PLR;PLR;FDP;0;2292;3.5258283851
+2023;15;Appenzell Ausserrhoden;1;1;Claudia Frischknecht (Die Mitte);;;34;Mitte;Centre;Centro;Centre;0;2836;15.895969957
+2023;15;Appenzell Ausserrhoden;2;2;Matthias Tischhauser (FDP.Die Liberalen);;;1;FDP;PLR;PLR;FDP;0;6373;35.721091867
+2023;15;Appenzell Ausserrhoden;3;3;David Zuberbühler (Schweizerische Volkspartei);;;4;SVP;UDC;UDC;SVP;1;8502;47.654279469
+2023;15;Appenzell Ausserrhoden;99;99;Vereinzelte / Autres / Altri;;;35;Übrige;Autres;Altri;Others;0;130;0.7286587075
+2023;16;Appenzell Innerrhoden;1;1;Thomas Rechsteiner (Die Mitte);;;34;Mitte;Centre;Centro;Centre;1;2423;86.659513591
+2023;16;Appenzell Innerrhoden;2;2;Ruedi Eberle (SVP);;;4;SVP;UDC;UDC;SVP;0;68;2.4320457797
+2023;16;Appenzell Innerrhoden;99;99;Vereinzelte / Autres / Altri;;;35;Übrige;Autres;Altri;Others;0;305;10.908440629
+2023;17;St. Gallen;1;1;SVP Schweizerische Volkspartei;A;;4;SVP;UDC;UDC;SVP;5;596745;34.481732474
+2023;17;St. Gallen;2;2a;Die Mitte, Hauptliste Nord-West;B;B1;34;Mitte;Centre;Centro;Centre;1;101941;5.89045956
+2023;17;St. Gallen;3;2b;Die Mitte, Hauptliste Süd-Ost;B;B1;34;Mitte;Centre;Centro;Centre;1;134317;7.7612428436
+2023;17;St. Gallen;4;2c;Die Mitte, Perspektivenliste Nord-West;B;B1;34;Mitte;Centre;Centro;Centre;0;16896;0.9763020249
+2023;17;St. Gallen;5;2d;Die Mitte, Perspektivenliste Süd-Ost;B;B1;34;Mitte;Centre;Centro;Centre;0;20760;1.1995756414
+2023;17;St. Gallen;6;2e;Die Mitte, Die Junge Mitte Liste Nord-West;B;B1;34;Mitte;Centre;Centro;Centre;0;16045;0.9271286689
+2023;17;St. Gallen;7;2f;Die Mitte, Die Junge Mitte Liste Süd-Ost;B;B1;34;Mitte;Centre;Centro;Centre;0;12655;0.7312442073
+2023;17;St. Gallen;8;2g;Die Mitte, Die Erfahrenen;B;B1;34;Mitte;Centre;Centro;Centre;0;23305;1.3466334453
+2023;17;St. Gallen;9;3a;SP und Gewerkschaften, Hauptliste;C;C1;3;SP;PS;PS;SP;2;184093;10.637450798
+2023;17;St. Gallen;10;3b;SP und Gewerkschaften, Nachwuchsliste;C;C1;3;SP;PS;PS;SP;0;28352;1.6382643828
+2023;17;St. Gallen;11;3c;SP und Gewerkschaften, JUSO;C;C1;3;SP;PS;PS;SP;0;7847;0.4534234132
+2023;17;St. Gallen;12;4a;FDP.Die Liberalen, Hauptliste;D;;1;FDP;PLR;PLR;FDP;2;195781;11.312818818
+2023;17;St. Gallen;13;4b;FDP.Die Liberalen, Frauen;D;;1;FDP;PLR;PLR;FDP;0;25017;1.4455579876
+2023;17;St. Gallen;14;4c;FDP.Die Liberalen, Umweltfreisinnige;D;;1;FDP;PLR;PLR;FDP;0;15642;0.903842109
+2023;17;St. Gallen;15;4d;FDP.Die Liberalen, Jungfreisinnige I;D;;1;FDP;PLR;PLR;FDP;0;5757;0.3326568867
+2023;17;St. Gallen;16;4e;FDP.Die Liberalen, Jungfreisinnige II;D;;1;FDP;PLR;PLR;FDP;0;7870;0.4547524228
+2023;17;St. Gallen;17;5a;GRÜNE, Hauptliste;C;C2;13;GRÜNE;VERT-E-S;VERDI;GREENS;1;114278;6.6033287646
+2023;17;St. Gallen;18;5b;GRÜNE, Junge Grüne;C;C2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;13329;0.7701899675
+2023;17;St. Gallen;19;5c;GRÜNE, Newcomers;C;C2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;11588;0.6695897174
+2023;17;St. Gallen;20;5d;GRÜNE, Evergreens;C;C2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;10709;0.6187984366
+2023;17;St. Gallen;21;6a;Grünliberale (GLP), Hauptliste;C;C3;31;GLP;PVL;PVL;GLP;0;87890;5.078550247
+2023;17;St. Gallen;22;6b;Grünliberale (GLP), Junge Grünliberale;C;C3;31;GLP;PVL;PVL;GLP;0;13271;0.7668385519
+2023;17;St. Gallen;23;7;EDU – Eidgenössisch-Demokratische Union;A;;16;EDU;UDF;UDF;EDU;0;19883;1.1488999267
+2023;17;St. Gallen;24;8a;EVP Kanton St.Gallen, Liste St.Gallen-Wil;B;B2;7;EVP;PEV;PEV;EVP;0;12141;0.7015437314
+2023;17;St. Gallen;25;8b;EVP Kanton St.Gallen, Liste Süd;B;B2;7;EVP;PEV;PEV;EVP;0;12866;0.743436426
+2023;17;St. Gallen;26;9;Parteifrei SG;E;;35;Übrige;Autres;Altri;Others;0;5341;0.3086191474
+2023;17;St. Gallen;27;10;AuF SG / Aufrecht St.Gallen;E;;35;Übrige;Autres;Altri;Others;0;25991;1.5018386559
+2023;17;St. Gallen;28;11;MASS-VOLL! Bewegung für Freiheit, Souveränität und Grundrechte;;;35;Übrige;Autres;Altri;Others;0;7587;0.4383998262
+2023;17;St. Gallen;29;12;Schweizer Demokraten, für unser Volk und unsere Heimat;E;;14;SD;DS;DS;SD;0;2715;0.1568809184
+2023;18;Graubünden / Grigioni / Grischun;1;1;SVP POWER - Schweizerische Volkspartei;B;B1;4;SVP;UDC;UDC;SVP;2;67051;22.79971573
+2023;18;Graubünden / Grigioni / Grischun;2;2;Eidgenössisch-Demokratische Union;B;;16;EDU;UDF;UDF;EDU;0;3472;1.1806030188
+2023;18;Graubünden / Grigioni / Grischun;3;3;GRÜNE Verantwortung;C;C2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;2702;0.9187757364
+2023;18;Graubünden / Grigioni / Grischun;4;4;Die Mitte - Aufbruch;A;A2;34;Mitte;Centre;Centro;Centre;0;3333;1.1333380938
+2023;18;Graubünden / Grigioni / Grischun;5;5;SVP PUURA - Schweizerische Volkspartei;B;B1;4;SVP;UDC;UDC;SVP;0;14195;4.8268029529
+2023;18;Graubünden / Grigioni / Grischun;6;6;JSVP - junge SVP Graubünden;B;B1;4;SVP;UDC;UDC;SVP;0;1461;0.4967917657
+2023;18;Graubünden / Grigioni / Grischun;7;7;GRÜNE Zukunft;C;C2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;12722;4.325930762
+2023;18;Graubünden / Grigioni / Grischun;8;8;Die Mitte - Zukunft;A;A2;34;Mitte;Centre;Centro;Centre;0;4361;1.4828945176
+2023;18;Graubünden / Grigioni / Grischun;9;9;EVP Graubünden;;;7;EVP;PEV;PEV;EVP;0;2999;1.0197662596
+2023;18;Graubünden / Grigioni / Grischun;10;10;SVP Gipfelstürmer - Schweizerische Volkspartei;B;B1;4;SVP;UDC;UDC;SVP;0;4352;1.4798341987
+2023;18;Graubünden / Grigioni / Grischun;11;11;Die Mitte - Fortschritt;A;A2;34;Mitte;Centre;Centro;Centre;0;7717;2.6240534264
+2023;18;Graubünden / Grigioni / Grischun;12;12;FDP-die Erste;A;A1;1;FDP;PLR;PLR;FDP;1;33728;11.46871504
+2023;18;Graubünden / Grigioni / Grischun;13;13;Die Mitte - Vertrauen;A;A2;34;Mitte;Centre;Centro;Centre;1;54770;18.623740594
+2023;18;Graubünden / Grigioni / Grischun;14;14;SP JUSO 1;C;C1;3;SP;PS;PS;SP;0;2018;0.6861915012
+2023;18;Graubünden / Grigioni / Grischun;15;15;SP Sozialdemokratische Partei;C;C1;3;SP;PS;PS;SP;1;49012;16.665816578
+2023;18;Graubünden / Grigioni / Grischun;16;16;FDP-die Jungen;A;A1;1;FDP;PLR;PLR;FDP;0;1930;0.6562683832
+2023;18;Graubünden / Grigioni / Grischun;17;17;FDP-die Zweite;A;A1;1;FDP;PLR;PLR;FDP;0;4761;1.6189086903
+2023;18;Graubünden / Grigioni / Grischun;18;18;SP JUSO 2;C;C1;3;SP;PS;PS;SP;0;1226;0.4168834393
+2023;18;Graubünden / Grigioni / Grischun;19;19;Freie Unabhängige Bündner;C;;35;Übrige;Autres;Altri;Others;0;997;0.3390153254
+2023;18;Graubünden / Grigioni / Grischun;20;20;GLP Grünliberale Graubünden - Hauptliste;C;C3;31;GLP;PVL;PVL;GLP;0;12836;4.3646948012
+2023;18;Graubünden / Grigioni / Grischun;21;21;GLP Grünliberale Graubünden - Plus 1;C;C3;31;GLP;PVL;PVL;GLP;0;1681;0.5715995607
+2023;18;Graubünden / Grigioni / Grischun;22;22;GLP Grünliberale Graubünden - Plus 2;C;C3;31;GLP;PVL;PVL;GLP;0;1739;0.5913216157
+2023;18;Graubünden / Grigioni / Grischun;23;23;GLP Grünliberale Graubünden - Plus 3;C;C3;31;GLP;PVL;PVL;GLP;0;1004;0.3413955734
+2023;18;Graubünden / Grigioni / Grischun;24;24;GLP Grünliberale Graubünden - Junge;C;C3;31;GLP;PVL;PVL;GLP;0;1121;0.3811797189
+2023;18;Graubünden / Grigioni / Grischun;25;25;SVP Senioren - Schweizerische Volkspartei;B;B1;4;SVP;UDC;UDC;SVP;0;2899;0.9857627165
+2023;19;Aargau;1;1a;SVP – Schweizerische Volkspartei;A;A1;4;SVP;UDC;UDC;SVP;7;1102499;34.513276276
+2023;19;Aargau;2;1b;JSVP – Junge Schweizerische Volkspartei;A;A1;4;SVP;UDC;UDC;SVP;0;31275;0.9790509701
+2023;19;Aargau;3;2a;SP – Sozialdemokratische Partei;B;B1;3;SP;PS;PS;SP;3;433698;13.576736935
+2023;19;Aargau;4;2b;JUSO – SP Jungsozialist*innen;B;B1;3;SP;PS;PS;SP;0;15465;0.4841254437
+2023;19;Aargau;5;2c;SP E&K – Energie und Klima;B;B1;3;SP;PS;PS;SP;0;18410;0.5763174536
+2023;19;Aargau;6;2d;SP F&J – Familie und Jugend;B;B1;3;SP;PS;PS;SP;0;13971;0.4373563902
+2023;19;Aargau;7;2e;SP GfV – Gemeinsam für Vielfalt;B;B1;3;SP;PS;PS;SP;0;11109;0.3477626611
+2023;19;Aargau;8;2f;SP GE – Gesundheit;B;B1;3;SP;PS;PS;SP;0;21013;0.6578032945
+2023;19;Aargau;9;2g;SP K&K – Kunst und Kultur;B;B1;3;SP;PS;PS;SP;0;10922;0.3419087033
+2023;19;Aargau;10;3a;FDP.Die Liberalen;A;A2;1;FDP;PLR;PLR;FDP;2;350886;10.984341445
+2023;19;Aargau;11;3b;FDP.Die Liberalen – Jungfreisinnige;A;A2;1;FDP;PLR;PLR;FDP;0;16944;0.5304249285
+2023;19;Aargau;12;3c;FDP 60+ – Liberal für 60+;A;A2;1;FDP;PLR;PLR;FDP;0;9740;0.304906681
+2023;19;Aargau;13;3d;FDP Regio – Liberal für Gemeinden und Regionen;A;A2;1;FDP;PLR;PLR;FDP;0;10671;0.3340512519
+2023;19;Aargau;14;3e;FDP Unt. – Liberal für Unternehmen;A;A2;1;FDP;PLR;PLR;FDP;0;13556;0.4243649864
+2023;19;Aargau;15;3f;FDP G+S – Liberal für Gesundheit und Sicherheit;A;A2;1;FDP;PLR;PLR;FDP;0;15199;0.4757984235
+2023;19;Aargau;16;4a;DieMitte.Miteinander.Für den Aargau.;C;C1;34;Mitte;Centre;Centro;Centre;2;280598;8.784004608
+2023;19;Aargau;17;4b;MitteAR.Miteinander.Für Aarau Regio.;C;C1;34;Mitte;Centre;Centro;Centre;0;8048;0.2519393192
+2023;19;Aargau;18;4c;MitteBad.Miteinander.Für den Bezirk Baden.;C;C1;34;Mitte;Centre;Centro;Centre;0;18329;0.573781782
+2023;19;Aargau;19;4d;MitteBZ.Miteinander.Für Brugg und das Zurzibiet.;C;C1;34;Mitte;Centre;Centro;Centre;0;15397;0.4819967318
+2023;19;Aargau;20;4e;MitteExe.Miteinander.Für die Städte und Gemeinden.;C;C1;34;Mitte;Centre;Centro;Centre;0;6503;0.2035737317
+2023;19;Aargau;21;4f;MitteFA.Miteinander.Für das Freiamt.;C;C1;34;Mitte;Centre;Centro;Centre;0;21585;0.6757095185
+2023;19;Aargau;22;4g;MitteFT.Miteinander.Für das Fricktal.;C;C1;34;Mitte;Centre;Centro;Centre;0;12366;0.3871125275
+2023;19;Aargau;23;4h;MitteKL.Miteinander.Für Kulm und Lenzburg.;C;C1;34;Mitte;Centre;Centro;Centre;0;5411;0.1693891223
+2023;19;Aargau;24;4i;MitteLA.Miteinander.Für Land- & Ernährungswirtschaft.;C;C1;34;Mitte;Centre;Centro;Centre;0;9144;0.2862491469
+2023;19;Aargau;25;4j;MitteZof.Miteinander.Für den Bezirk Zofingen.;C;C1;34;Mitte;Centre;Centro;Centre;0;5952;0.1863249041
+2023;19;Aargau;26;5a;GRÜNE;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;1;185169;5.7966391395
+2023;19;Aargau;27;5b;JG – Junge Grüne;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;22052;0.6903287608
+2023;19;Aargau;28;5c;GRÜNE Bio-Bäuerinnen*;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;20191;0.6320709237
+2023;19;Aargau;29;6a;GLP – Grünliberale Partei;B;B3;31;GLP;PVL;PVL;GLP;1;200338;6.2714984254
+2023;19;Aargau;30;6b;JGLP – Junge Grünliberale;B;B3;31;GLP;PVL;PVL;GLP;0;22928;0.7177515793
+2023;19;Aargau;31;6c;GLP-S – Grünliberale Seniorinnen und Senioren;B;B3;31;GLP;PVL;PVL;GLP;0;5838;0.1827561811
+2023;19;Aargau;32;6d;GLP-W – Wirtschaft, Industrie und Gewerbe;B;B3;31;GLP;PVL;PVL;GLP;0;6403;0.200443273
+2023;19;Aargau;33;6e;GLP-Wi – Wissenschaft und Forschung;B;B3;31;GLP;PVL;PVL;GLP;0;17140;0.5365606276
+2023;19;Aargau;34;6f;GLP-G – Gesundheit, Pflege und Medizin;B;B3;31;GLP;PVL;PVL;GLP;0;8912;0.2789864827
+2023;19;Aargau;35;6g;GLP-E – Gesellschaft und Engagement;B;B3;31;GLP;PVL;PVL;GLP;0;4190;0.1311662211
+2023;19;Aargau;36;6h;GLP-M – GLP Mutschellen;B;B3;31;GLP;PVL;PVL;GLP;0;5584;0.1748048159
+2023;19;Aargau;37;7a;engagiert. EVP – Evangelische Volkspartei;C;C2;7;EVP;PEV;PEV;EVP;0;97935;3.0658147645
+2023;19;Aargau;38;7b;engagiert. JEVP We. – Junge Evangelische Volkspartei West;C;C2;7;EVP;PEV;PEV;EVP;0;6749;0.2112746602
+2023;19;Aargau;39;7c;engagiert. JEVP Ost – Junge Evangelische Volkspartei Ost;C;C2;7;EVP;PEV;PEV;EVP;0;2618;0.0819554097
+2023;19;Aargau;40;7d;engagiert. EVP+ – Evangelische Volkspartei Plus;C;C2;7;EVP;PEV;PEV;EVP;0;3268;0.1023033915
+2023;19;Aargau;41;7e;engagiert. für eine starke Pflege (enP);C;C2;35;Übrige;Autres;Altri;Others;0;12396;0.3880516651
+2023;19;Aargau;42;7f;engagiert. für florierende KMU (enK);C;C2;35;Übrige;Autres;Altri;Others;0;3947;0.1235592064
+2023;19;Aargau;43;7g;engagiert. für eine gute Bildung (enB);C;C2;35;Übrige;Autres;Altri;Others;0;12261;0.3838255458
+2023;19;Aargau;44;7h;engagiert. für eine sichere Energieversorgung (enE);C;C2;35;Übrige;Autres;Altri;Others;0;3211;0.1005190301
+2023;19;Aargau;45;8;EDU – Eidgenössisch-Demokratische Union;A;;16;EDU;UDF;UDF;EDU;0;31643;0.9905710583
+2023;19;Aargau;46;9;PPAG – Piratenpartei;;;35;Übrige;Autres;Altri;Others;0;11014;0.3447887253
+2023;19;Aargau;47;10;LOVB – Lösungs-Orientierte Volks-Bewegung;D;;35;Übrige;Autres;Altri;Others;0;7429;0.2325617796
+2023;19;Aargau;48;11;MASS-VOLL! Bewegung für Freiheit, Souveränität & Grundrechte;;;35;Übrige;Autres;Altri;Others;0;30936;0.968438715
+2023;19;Aargau;49;12;pda-ag – Partei der Arbeit Aargau;;;9;PdA/Sol.;PST/Sol.;PdL/Sol.;PdA/Sol.;0;3521;0.1102234521
+2023;19;Aargau;50;13;MuPa – Musikpartei;D;;35;Übrige;Autres;Altri;Others;0;2269;0.0710301088
+2023;19;Aargau;51;14;Partei rechts-punkt.ch;D;;35;Übrige;Autres;Altri;Others;0;7193;0.225173897
+2023;19;Aargau;52;15;SLÉP – Schweizerische Liberté Égalité Partei;D;;35;Übrige;Autres;Altri;Others;0;594;0.0185949249
+2023;20;Thurgau;1;1;Junge Schweizerische Volkspartei;D;;4;SVP;UDC;UDC;SVP;0;5719;1.1738192536
+2023;20;Thurgau;2;2;Junge Evangelische Volkspartei;B;B2;7;EVP;PEV;PEV;EVP;0;1592;0.32675647
+2023;20;Thurgau;3;3;Aufrecht Thurgau;A;;35;Übrige;Autres;Altri;Others;0;9186;1.8854176715
+2023;20;Thurgau;4;4;Sozialdemokratische Partei - Liste 60+;C;C2;3;SP;PS;PS;SP;0;3501;0.7185768853
+2023;20;Thurgau;5;5;GRÜNE Landwirtschaft mit Zukunft;C;C1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;7696;1.5795966035
+2023;20;Thurgau;6;6;Jungfreisinnige Thurgau;B;B1;1;FDP;PLR;PLR;FDP;0;1797;0.3688325229
+2023;20;Thurgau;7;7;Junge Grünliberale;C;C3;31;GLP;PVL;PVL;GLP;0;3129;0.6422242428
+2023;20;Thurgau;8;8;Eidgenössisch-Demokratische Union;A;A1;16;EDU;UDF;UDF;EDU;0;11837;2.4295328737
+2023;20;Thurgau;9;9;FDP.Die Liberalen Thurgau;B;B1;1;FDP;PLR;PLR;FDP;1;50557;10.376775661
+2023;20;Thurgau;10;10;Evangelische Volkspartei - Hauptliste;B;B2;7;EVP;PEV;PEV;EVP;0;10335;2.1212488173
+2023;20;Thurgau;11;11;GRÜNE Thurgau - Hauptliste;C;C1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;27308;5.6049407549
+2023;20;Thurgau;12;12;Die Mitte - Hauptliste;B;B3;34;Mitte;Centre;Centro;Centre;1;50418;10.348246044
+2023;20;Thurgau;13;13;SP - Sozialdemokratische Partei und Gewerkschaften;C;C2;3;SP;PS;PS;SP;1;43921;9.0147430385
+2023;20;Thurgau;14;14;Schweizerische Volkspartei;D;;4;SVP;UDC;UDC;SVP;3;190597;39.119851071
+2023;20;Thurgau;15;15;GRÜNE Panther - Senioren;C;C1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;2287;0.469404552
+2023;20;Thurgau;16;16;Grünliberale - Stammliste;C;C3;31;GLP;PVL;PVL;GLP;0;20409;4.1889276353
+2023;20;Thurgau;17;17;Jungsozialist*innen/JUSO;C;C2;3;SP;PS;PS;SP;0;2504;0.5139435935
+2023;20;Thurgau;18;18;Junge Grüne Thurgau;C;C1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;4210;0.8640984539
+2023;20;Thurgau;19;19;Grünliberale - Senior;C;C3;31;GLP;PVL;PVL;GLP;0;766;0.1572207638
+2023;20;Thurgau;20;20;Grünliberale - Bezirk Arbon;C;C3;31;GLP;PVL;PVL;GLP;0;1457;0.2990478497
+2023;20;Thurgau;21;21;Grünliberale - Bezirk Münchwilen;C;C3;31;GLP;PVL;PVL;GLP;0;1252;0.2569717967
+2023;20;Thurgau;22;22;Grünliberale - Bezirk Frauenfeld;C;C3;31;GLP;PVL;PVL;GLP;0;1962;0.4026986144
+2023;20;Thurgau;23;23;Grünliberale - Bezirk Weinfelden;C;C3;31;GLP;PVL;PVL;GLP;0;1874;0.3846366989
+2023;20;Thurgau;24;24;Grünliberale - Bezirk Kreuzlingen;C;C3;31;GLP;PVL;PVL;GLP;0;1525;0.3130047844
+2023;20;Thurgau;25;25;Die Junge Mitte - Region Thurtal;B;B3;34;Mitte;Centre;Centro;Centre;0;2354;0.4831562376
+2023;20;Thurgau;26;26;Die Mitte - Region Thurtal;B;B3;34;Mitte;Centre;Centro;Centre;0;4066;0.8345425923
+2023;20;Thurgau;27;27;Die Mitte - Region Münchwilen-Hinterthurgau;B;B3;34;Mitte;Centre;Centro;Centre;0;3189;0.6545391851
+2023;20;Thurgau;28;28;Die Mitte - Region Kreuzlingen-Bodensee;B;B3;34;Mitte;Centre;Centro;Centre;0;2406;0.4938291876
+2023;20;Thurgau;29;29;Die Mitte - Region Arbon-Oberthurgau;B;B3;34;Mitte;Centre;Centro;Centre;0;3741;0.7678366546
+2023;20;Thurgau;30;30;Die Mitte - Junge und Erfahrene Kreuzlingen-Bodensee;B;B3;34;Mitte;Centre;Centro;Centre;0;1116;0.2290579274
+2023;20;Thurgau;31;31;Die Mitte - Region Frauenfeld-Untersee;B;B3;34;Mitte;Centre;Centro;Centre;0;3647;0.7485432449
+2023;20;Thurgau;32;32;Junge Eidgenössisch-Demokratische Union;A;A1;16;EDU;UDF;UDF;EDU;0;1827;0.3749899941
+2023;20;Thurgau;33;33;MASS-VOLL! Bewegung für Freiheit, Souveränität und Grundrechte;;;35;Übrige;Autres;Altri;Others;0;5222;1.0718104812
+2023;20;Thurgau;34;34;Die Junge Mitte - Region Münchwilen-Hinterthurgau;B;B3;34;Mitte;Centre;Centro;Centre;0;2188;0.4490848972
+2023;20;Thurgau;35;35;Die Junge Mitte - Region Frauenfeld-Untersee;B;B3;34;Mitte;Centre;Centro;Centre;0;699;0.1434690782
+2023;20;Thurgau;36;36;Die Mitte - International;B;B3;34;Mitte;Centre;Centro;Centre;0;919;0.1886238668
+2023;21;Ticino;1;1;VERDI e Forum Alternativo - Sanità;A;A2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;8641;1.0548855447
+2023;21;Ticino;2;2;Avanti con Ticino&Lavoro;;;35;Übrige;Autres;Altri;Others;0;35069;4.2811921269
+2023;21;Ticino;3;3;VERDI e Forum Alternativo - Sempreverdi;A;A2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;3327;0.4061571817
+2023;21;Ticino;4;4;VERDI e Forum Alternativo - Clima;A;A2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;14246;1.7391389272
+2023;21;Ticino;5;5;Partito liberale radicale ticinese - Libertà, energia e ambiente;D;;1;FDP;PLR;PLR;FDP;0;18825;2.2981391482
+2023;21;Ticino;6;6;Partito Socialista - PS60+;A;A1;3;SP;PS;PS;SP;0;7081;0.8644421412
+2023;21;Ticino;7;7;Lega dei Ticinesi - Nei Comuni;B;B1;18;Lega;Lega;Lega;Lega;0;17157;2.0945112014
+2023;21;Ticino;8;8;Verdi Liberali (PVL) - Giovani Verdi Liberali;C;;31;GLP;PVL;PVL;GLP;0;4584;0.5596106165
+2023;21;Ticino;9;9;Lega dei Ticinesi - Giovani Leghisti;B;B1;18;Lega;Lega;Lega;Lega;0;3991;0.4872177073
+2023;21;Ticino;10;10;il Centro - Più Voce ai Pensionati;E;E1;34;Mitte;Centre;Centro;Centre;0;6264;0.7647035126
+2023;21;Ticino;11;11;Movimento per le Valli del Ticino;E;;35;Übrige;Autres;Altri;Others;0;5327;0.6503153914
+2023;21;Ticino;12;12;Lega dei Ticinesi;B;B1;18;Lega;Lega;Lega;Lega;1;82152;10.029042619
+2023;21;Ticino;13;13;No UE - no NATO;;;35;Übrige;Autres;Altri;Others;0;13890;1.6956787659
+2023;21;Ticino;14;14;Lega dei Ticinesi - Donne;B;B1;18;Lega;Lega;Lega;Lega;0;4016;0.490269685
+2023;21;Ticino;15;15;Partito liberale radicale ticinese;D;;1;FDP;PLR;PLR;FDP;2;150175;18.333229566
+2023;21;Ticino;16;16;UDC - Artigiani e Imprenditori;B;B2;4;SVP;UDC;UDC;SVP;0;6665;0.8136572336
+2023;21;Ticino;17;17;il Centro;E;E1;34;Mitte;Centre;Centro;Centre;1;128916;15.737949877
+2023;21;Ticino;18;18;Partito liberale radicale ticinese - Giovani liberali radicali ticinesi;D;;1;FDP;PLR;PLR;FDP;0;4248;0.5185920373
+2023;21;Ticino;19;19;Lega dei Ticinesi - Over 60;B;B1;18;Lega;Lega;Lega;Lega;0;3132;0.3823517563
+2023;21;Ticino;20;20;HelvEthica Ticino;;;35;Übrige;Autres;Altri;Others;0;16910;2.0643576625
+2023;21;Ticino;21;21;Più Donne;;;35;Übrige;Autres;Altri;Others;0;6948;0.8482056203
+2023;21;Ticino;22;22;VERDI e Forum Alternativo - Giovani Verdi;A;A2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;6569;0.8019376396
+2023;21;Ticino;23;23;Verdi Liberali (PVL);C;;31;GLP;PVL;PVL;GLP;0;7804;0.952705334
+2023;21;Ticino;24;24;il Centro - Ticinesi nel mondo;E;E1;34;Mitte;Centre;Centro;Centre;0;1675;0.2044825006
+2023;21;Ticino;25;25;UDC - Donne;B;B2;4;SVP;UDC;UDC;SVP;0;3419;0.4173884594
+2023;21;Ticino;26;26;VERDI e Forum Alternativo;A;A2;13;GRÜNE;VERT-E-S;VERDI;GREENS;1;41569;5.0747063082
+2023;21;Ticino;27;27;il Centro - Giovani per il Ticino;E;E1;34;Mitte;Centre;Centro;Centre;0;5296;0.6465309391
+2023;21;Ticino;28;28;UDC - Agrari;B;B2;4;SVP;UDC;UDC;SVP;0;5121;0.6251670958
+2023;21;Ticino;29;29;UDC - Giovani;B;B2;4;SVP;UDC;UDC;SVP;0;2535;0.3094705307
+2023;21;Ticino;30;30;Partito Socialista;A;A1;3;SP;PS;PS;SP;1;88260;10.774701791
+2023;21;Ticino;31;31;il Centro - Giovani del Centro;E;E1;34;Mitte;Centre;Centro;Centre;0;2671;0.326073289
+2023;21;Ticino;32;32;Partito Socialista - GISO;A;A1;3;SP;PS;PS;SP;0;7013;0.8561407621
+2023;21;Ticino;33;33;UDC;B;B2;4;SVP;UDC;UDC;SVP;2;105645;12.897047029
+2023;22;Vaud;1;1;Les Jeunes du Centre;A;A1;34;Mitte;Centre;Centro;Centre;0;18419;0.5365432909
+2023;22;Vaud;2;2;Parti Pirate Vaudois;B;;35;Übrige;Autres;Altri;Others;0;27136;0.7904684697
+2023;22;Vaud;3;3;POP - Parti Ouvrier et Populaire;B;;9;PdA/Sol.;PST/Sol.;PdL/Sol.;PdA/Sol.;0;55152;1.6065712352
+2023;22;Vaud;4;4;Les Vert.e.s. Mouvement écologiste vaudois;B;B1;13;GRÜNE;VERT-E-S;VERDI;GREENS;3;403972;11.767656568
+2023;22;Vaud;5;5;Les Libres;A;;35;Übrige;Autres;Altri;Others;0;41401;1.206006232
+2023;22;Vaud;6;6;Jeunesse socialiste vaudoise - JSV;B;B2;3;SP;PS;PS;SP;0;36745;1.0703775029
+2023;22;Vaud;7;7;Parti socialiste vaudois;B;B2;3;SP;PS;PS;SP;6;830944;24.205300415
+2023;22;Vaud;8;8;Jeunes UDC Vaud;C;C1;4;SVP;UDC;UDC;SVP;0;37137;1.0817964165
+2023;22;Vaud;9;9;PLR.Les Libéraux-Radicaux;C;C2;1;FDP;PLR;PLR;FDP;4;697117;20.306935737
+2023;22;Vaud;10;10;Vert'Libéraux-Engagés pour demain;D;;31;GLP;PVL;PVL;GLP;0;78704;2.2926382089
+2023;22;Vaud;11;11;La Terre au Centre;A;A1;34;Mitte;Centre;Centro;Centre;0;55366;1.6128050299
+2023;22;Vaud;12;12;Vert'Libéraux;D;;31;GLP;PVL;PVL;GLP;1;135399;3.9441568516
+2023;22;Vaud;13;13;UDC Liberté et Mobilité;C;C1;4;SVP;UDC;UDC;SVP;0;102544;2.9870945885
+2023;22;Vaud;14;14;Vert'Libéraux-Jeunes Vert'Libéraux;D;;31;GLP;PVL;PVL;GLP;0;44624;1.2998918407
+2023;22;Vaud;15;15;Le Centre;A;A1;34;Mitte;Centre;Centro;Centre;1;79176;2.3063875131
+2023;22;Vaud;16;16;UDC Vaud;C;C1;4;SVP;UDC;UDC;SVP;4;518163;15.094026889
+2023;22;Vaud;17;17;UDF;;;16;EDU;UDF;UDF;EDU;0;21095;0.6144948544
+2023;22;Vaud;18;18;Jeunes vert·exs vaudois·exs;B;B1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;59910;1.7451712123
+2023;22;Vaud;19;19;Ensemble à Gauche (da., S&E, solidaritéS, indép.);B;;9;PdA/Sol.;PST/Sol.;PdL/Sol.;PdA/Sol.;0;93980;2.7376262817
+2023;22;Vaud;20;20;PLR.Énergie libérale;C;C2;1;FDP;PLR;PLR;FDP;0;50114;1.4598148913
+2023;22;Vaud;21;21;Jeunes Libéraux-Radicaux Vaudois;C;C2;1;FDP;PLR;PLR;FDP;0;20544;0.5984442895
+2023;22;Vaud;22;22;Alliance du Centre – PEV;A;;7;EVP;PEV;PEV;EVP;0;25259;0.7357916817
+2023;23;Valais / Wallis;1;1;Jeunes du Centre Valais Romand - Bas-Valais;A;A1;34;Mitte;Centre;Centro;Centre;0;3762;0.4368652999
+2023;23;Valais / Wallis;2;2;Jeunes du Centre Valais Romand - Valais central;A;A1;34;Mitte;Centre;Centro;Centre;0;8519;0.9892757814
+2023;23;Valais / Wallis;3;3;Parti socialiste du Valais Romand (PSVR);B;B1;3;SP;PS;PS;SP;1;77304;8.9769896706
+2023;23;Valais / Wallis;4;4;SVP Oberwallis – Power;C;C1;4;SVP;UDC;UDC;SVP;1;72569;8.4271339569
+2023;23;Valais / Wallis;5;5;SVP Oberwallis – Üfbruch;C;C1;4;SVP;UDC;UDC;SVP;0;3664;0.4254849704
+2023;23;Valais / Wallis;6;6;SVP Oberwallis – Chrampfer;C;C1;4;SVP;UDC;UDC;SVP;0;5413;0.6285890133
+2023;23;Valais / Wallis;7;7;Le Centre Valais romand;A;A1;34;Mitte;Centre;Centro;Centre;2;144736;16.807585338
+2023;23;Valais / Wallis;8;8;PLR.Les Libéraux-Radicaux / FDP.Die Liberalen (PLR FDP VS);D;;1;FDP;PLR;PLR;FDP;1;106240;12.337206129
+2023;23;Valais / Wallis;9;9;Jungfreisinnige Oberwallis (JF);D;;1;FDP;PLR;PLR;FDP;0;2697;0.3131913115
+2023;23;Valais / Wallis;10;10;Jeunes Libéraux-Radicaux Valais Central (JLR);D;;1;FDP;PLR;PLR;FDP;0;2915;0.3385067382
+2023;23;Valais / Wallis;11;11;Jeunes Libéraux-Radicaux Martigny et Région (JLR);D;;1;FDP;PLR;PLR;FDP;0;3796;0.4408135774
+2023;23;Valais / Wallis;12;12;Jeunes Libéraux-Radicaux Chablais (JLR);D;;1;FDP;PLR;PLR;FDP;0;4005;0.4650838719
+2023;23;Valais / Wallis;13;13;Avenir écologie // Zukunft und Nachhaltigkeit;D;;1;FDP;PLR;PLR;FDP;0;6604;0.7668948539
+2023;23;Valais / Wallis;14;14;Parti Socialiste 60+ du Valais Romand (PS 60+);B;B1;3;SP;PS;PS;SP;0;6504;0.7552822728
+2023;23;Valais / Wallis;15;15;UDC Valais Romand;C;C2;4;SVP;UDC;UDC;SVP;1;113687;13.201995041
+2023;23;Valais / Wallis;16;16;UDC Liberté et Démocratie;C;C2;4;SVP;UDC;UDC;SVP;0;5834;0.6774779796
+2023;23;Valais / Wallis;17;17;UDC Jeunes du Valais Central;C;C2;4;SVP;UDC;UDC;SVP;0;5260;0.6108217643
+2023;23;Valais / Wallis;18;18;UDC Jeunes du Bas-Valais;C;C2;4;SVP;UDC;UDC;SVP;0;4300;0.499340986
+2023;23;Valais / Wallis;19;19;Jeunesses socialistes de Sierre et région (JSVR);B;B1;3;SP;PS;PS;SP;0;2588;0.3005335981
+2023;23;Valais / Wallis;20;20;Jeunesses socialistes de Sion et région (JSVR);B;B1;3;SP;PS;PS;SP;0;2773;0.3220168731
+2023;23;Valais / Wallis;21;21;Jeunesses socialistes de Martigny et région (JSVR);B;B1;3;SP;PS;PS;SP;0;2713;0.3150493244
+2023;23;Valais / Wallis;22;22;Jeunesses socialistes du Chablais (JSVR);B;B1;3;SP;PS;PS;SP;0;3507;0.4072532181
+2023;23;Valais / Wallis;23;23;Femmes socialistes du Valais romand;B;B1;3;SP;PS;PS;SP;0;7964;0.9248259564
+2023;23;Valais / Wallis;24;24;Les Vert-es;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;1;55346;6.4270991192
+2023;23;Valais / Wallis;25;25;Grüne;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;10028;1.1645096297
+2023;23;Valais / Wallis;26;26;Jeunes Vert·e·x·s // Junge Grüne;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;7034;0.8168289525
+2023;23;Valais / Wallis;27;27;Mitte-Parteien – NEO - Die sozialliberale Mitte;A;A2;34;Mitte;Centre;Centro;Centre;0;24838;2.8843328862
+2023;23;Valais / Wallis;28;28;Mitte-Parteien – NEO - Die sozialliberale Mitte VS+;A;A2;34;Mitte;Centre;Centro;Centre;0;14156;1.6438769763
+2023;23;Valais / Wallis;29;29;Mitte-Parteien – NEO - Die sozialliberale Mitte J+;A;A2;34;Mitte;Centre;Centro;Centre;0;3775;0.4383749354
+2023;23;Valais / Wallis;30;30;Mitte-Parteien – Die Mitte Oberwallis;A;A2;34;Mitte;Centre;Centro;Centre;1;100435;11.663095798
+2023;23;Valais / Wallis;31;31;Mitte-Parteien – Die Junge Mitte Oberwallis;A;A2;34;Mitte;Centre;Centro;Centre;0;4502;0.5227983998
+2023;23;Valais / Wallis;32;32;Sozialdemokratische Partei Oberwallis (SPO);B;B1;3;SP;PS;PS;SP;0;18776;2.1803782218
+2023;23;Valais / Wallis;33;33;Jungsozialist*innen Oberwallis (JUSOO);B;B1;3;SP;PS;PS;SP;0;1041;0.1208869689
+2023;23;Valais / Wallis;34;34;Les Vert'libéraux // Die Grünliberalen;E;;31;GLP;PVL;PVL;GLP;0;14466;1.6798759776
+2023;23;Valais / Wallis;35;35;Jeunes Vert'libéraux // junge Grünliberale;E;;31;GLP;PVL;PVL;GLP;0;3032;0.3520934581
+2023;23;Valais / Wallis;36;36;Pop Valais/Wallis (Parti Ouvrier & Populaire / Partei der Arbeit);B;;9;PdA/Sol.;PST/Sol.;PdL/Sol.;PdA/Sol.;0;6352;0.7376311496
+2023;24;Neuchâtel;1;31;Parti Libéral-Radical Neuchâtelois (PLRN);A;;1;FDP;PLR;PLR;FDP;1;33611;18.857053091
+2023;24;Neuchâtel;2;32;Parti Libéral-Radical Neuchâtelois (PLRN), Jeunes Libéraux-Radicaux (JLR);A;;1;FDP;PLR;PLR;FDP;0;3748;2.1027709674
+2023;24;Neuchâtel;3;33A;Parti socialiste neuchâtelois (PSN);B;B1;3;SP;PS;PS;SP;1;36055;20.228230317
+2023;24;Neuchâtel;4;33B;Parti socialiste neuchâtelois (PSN), Jeunesse socialiste neuchâteloise (JSN);B;B1;3;SP;PS;PS;SP;0;4061;2.2783759068
+2023;24;Neuchâtel;5;34;Parti ouvrier et Populaire (POP);B;;9;PdA/Sol.;PST/Sol.;PdL/Sol.;PdA/Sol.;0;17506;9.8215337661
+2023;24;Neuchâtel;6;35A;Les Vert-e-s neuchâtelois-es;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;1;24534;13.764509849
+2023;24;Neuchâtel;7;35B;Les Vert-e-s neuchâtelois-es, Jeunes Vert-e-s Neuchâtel;B;B2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;4864;2.7288895372
+2023;24;Neuchâtel;8;36;solidaritéS;B;;9;PdA/Sol.;PST/Sol.;PdL/Sol.;PdA/Sol.;0;3300;1.8514258784
+2023;24;Neuchâtel;9;37A;Union Démocratique du Centre (UDC);C;C1;4;SVP;UDC;UDC;SVP;1;29071;16.309939913
+2023;24;Neuchâtel;10;37B;Union Démocratique du Centre (UDC), Jeunes UDC Neuchâtel;C;C1;4;SVP;UDC;UDC;SVP;0;1767;0.9913544022
+2023;24;Neuchâtel;11;38;Le Centre;D;;34;Mitte;Centre;Centro;Centre;0;4611;2.5869468865
+2023;24;Neuchâtel;12;39A;Parti vert'libéral (PVL);D;D1;31;GLP;PVL;PVL;GLP;0;7624;4.2773548174
+2023;24;Neuchâtel;13;39B;Parti vert'libéral (PVL), Jeunes vert'libéraux;D;D1;31;GLP;PVL;PVL;GLP;0;1754;0.9840609063
+2023;24;Neuchâtel;14;39C;Parti vert'libéral (PVL), Entrepreneurs vert'libéraux;D;D1;31;GLP;PVL;PVL;GLP;0;2678;1.5024601523
+2023;24;Neuchâtel;15;40;Parti Évangélique (PEV);D;;7;EVP;PEV;PEV;EVP;0;1883;1.056434827
+2023;24;Neuchâtel;16;41;Union Démocratique Fédérale (UDF);C;;16;EDU;UDF;UDF;EDU;0;1174;0.6586587822
+2023;25;Genève;1;1;PLR.Les Libéraux-Radicaux Genève;A;A2;1;FDP;PLR;PLR;FDP;2;191814;15.346826567
+2023;25;Genève;2;2;Ensemble à Gauche : solidaritéS · DAL · Parti du Travail;D;;9;PdA/Sol.;PST/Sol.;PdL/Sol.;PdA/Sol.;0;31592;2.5276410737
+2023;25;Genève;3;3;Europe et international - PVL;B;;31;GLP;PVL;PVL;GLP;0;3217;0.2573886216
+2023;25;Genève;4;4;Les Vert-e-s;D;D1;13;GRÜNE;VERT-E-S;VERDI;GREENS;2;151734;12.140069976
+2023;25;Genève;5;5;UDC International;A;A3;4;SVP;UDC;UDC;SVP;0;9164;0.733201532
+2023;25;Genève;6;6;Le Centre;A;A1;34;Mitte;Centre;Centro;Centre;1;87633;7.0114196699
+2023;25;Genève;7;7;Ensemble à Gauche - Liste d'Union Populaire (EAG-LUP);D;D3;35;Übrige;Autres;Altri;Others;0;19606;1.5686544344
+2023;25;Genève;8;8;Les Socialistes;D;D2;3;SP;PS;PS;SP;3;219897;17.593716421
+2023;25;Genève;9;9;MCG - Mouvement Citoyens Genevois;A;A4;33;MCR;MCR;MCR;MCR;2;121858;9.7497241693
+2023;25;Genève;10;10;Les Jeunes du Centre;A;A1;34;Mitte;Centre;Centro;Centre;0;8457;0.6766352418
+2023;25;Genève;11;11;Jeunes UDC;A;A3;4;SVP;UDC;UDC;SVP;0;4117;0.3293966289
+2023;25;Genève;12;12;EAG - LUP : Retraité · e · s fâchés contre la hausse des prix et la baisse des rentes;D;D3;35;Übrige;Autres;Altri;Others;0;17197;1.3759130015
+2023;25;Genève;13;13;Le Centre - Indépendants;A;A1;34;Mitte;Centre;Centro;Centre;0;5919;0.4735726613
+2023;25;Genève;14;14;Les Jeunes Vert'libéraux;B;;31;GLP;PVL;PVL;GLP;0;10327;0.8262518792
+2023;25;Genève;15;15;MCG - Les Femmes;A;A4;33;MCR;MCR;MCR;MCR;0;6239;0.4991755083
+2023;25;Genève;16;16;EAG - LUP : Voix des quartiers populaires;D;D3;35;Übrige;Autres;Altri;Others;0;3830;0.3064340755
+2023;25;Genève;17;17;EAG - LUP : travailleuses en colère;D;D3;35;Übrige;Autres;Altri;Others;0;3564;0.2851517089
+2023;25;Genève;18;18;Les Vert'libéraux - PVL;B;;31;GLP;PVL;PVL;GLP;0;64514;5.1616939804
+2023;25;Genève;19;19;Alliance Chrétienne Pour Genève (PEV - UDF);C;;7;EVP;PEV;PEV;EVP;0;5002;0.4002045027
+2023;25;Genève;20;20;MCG - Des opposants à la hausse des primes d'assurance-maladie;A;A4;33;MCR;MCR;MCR;MCR;0;25637;2.0511880921
+2023;25;Genève;21;21;Liberté;C;;35;Übrige;Autres;Altri;Others;0;16367;1.309505617
+2023;25;Genève;22;22;40 ans d'engagements - Les Vert-e-s;D;D1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;7370;0.5896655708
+2023;25;Genève;23;23;Le Peuple d'abord;C;;35;Übrige;Autres;Altri;Others;0;4675;0.3740415934
+2023;25;Genève;24;24;Les Jeunes Vert-e-x-s;D;D1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;19812;1.5851362672
+2023;25;Genève;25;25;Sport et nature - PVL;B;;31;GLP;PVL;PVL;GLP;0;4684;0.3747616735
+2023;25;Genève;26;26;Les Vert-e-s pour une économie durable et des emplois locaux;D;D1;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;13161;1.0529970933
+2023;25;Genève;27;27;Finance durable - PVL;B;;31;GLP;PVL;PVL;GLP;0;1483;0.1186531942
+2023;25;Genève;28;28;UDC;A;A3;4;SVP;UDC;UDC;SVP;2;177505;14.20197926
+2023;25;Genève;29;29;Jeunesse Socialiste Genevoise;D;D2;3;SP;PS;PS;SP;0;9499;0.7600045125
+2023;25;Genève;30;30;Les Jeunes Libéraux-Radicaux;A;A2;1;FDP;PLR;PLR;FDP;0;3987;0.3189954723
+2023;26;Jura;1;1;Parti socialiste jurassien (PSJ);A;A1;3;SP;PS;PS;SP;1;11325;24.201820746
+2023;26;Jura;2;2;Jeunesse socialiste jurassienne (JSJ);A;A1;3;SP;PS;PS;SP;0;2538;5.4237722785
+2023;26;Jura;3;3;Les Vert-e-s Jura (Vert-e-s);A;A2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;3826;8.1762619139
+2023;26;Jura;4;4;Les Jeunes Vert-e-s Jura (Jeunes Vert-e-s);A;A2;13;GRÜNE;VERT-E-S;VERDI;GREENS;0;1361;2.9084925418
+2023;26;Jura;5;5;Le Centre Jura - Avenir (Centre-A);B;B1;34;Mitte;Centre;Centro;Centre;0;2658;5.6802154122
+2023;26;Jura;6;6;Le Centre Jura (Centre);B;B1;34;Mitte;Centre;Centro;Centre;0;8764;18.728896867
+2023;26;Jura;7;7;Les Jeunes du Centre (JDC);B;B1;34;Mitte;Centre;Centro;Centre;0;957;2.0451339915
+2023;26;Jura;8;8;Parti libéral-radical jurassien (PLRJ);C;C1;1;FDP;PLR;PLR;FDP;0;2842;6.0734282173
+2023;26;Jura;9;9;Parti libéral-radical jurassien - Engagement (PLRJ-Engagement);C;C1;1;FDP;PLR;PLR;FDP;0;628;1.3420523999
+2023;26;Jura;10;10;Parti libéral-radical jurassien - Equilibre (PLRJ-Equilibre);C;C1;1;FDP;PLR;PLR;FDP;0;588;1.2565713553
+2023;26;Jura;11;11;Union démocratique du Centre (UDC);C;C2;4;SVP;UDC;UDC;SVP;1;7406;15.826815404
+2023;26;Jura;12;12;Union Démocratique du Centre - Relève (UDC Relève);C;C2;4;SVP;UDC;UDC;SVP;0;1049;2.2417403941
+2023;26;Jura;13;13;Union Démocratique du Centre - Jeunes (JUDC);C;C2;4;SVP;UDC;UDC;SVP;0;483;1.0321836133
+2023;26;Jura;14;14;Les Socio-Chrétiens (PEV);B;;7;EVP;PEV;PEV;EVP;0;416;0.8890028636
+2023;26;Jura;15;15;Vert'libéraux (PVL);D;;31;GLP;PVL;PVL;GLP;0;871;1.8613497457
+2023;26;Jura;16;16;Jeunes Vert'libéraux (JVL);D;;31;GLP;PVL;PVL;GLP;0;252;0.5385305808
+2023;26;Jura;17;17;HelvEthica (HE);;;35;Übrige;Autres;Altri;Others;0;830;1.773731675
