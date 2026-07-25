@@ -1,9 +1,22 @@
-# Sitzgewinn
+# Sitzgewinn 🪑
+
+[![Licence: CC BY-NC-SA 4.0](https://img.shields.io/badge/licence-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](requirements.txt)
+[![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io)
+[![Reproduktionstest](https://img.shields.io/badge/2023%20Reproduktion-194%2F194-brightgreen.svg)](tests/test_allocation.py)
 
 Ein Rechner für Sitzmargen bei Schweizer Nationalratswahlen. Reimplementiert
 das Sitzzuteilungsverfahren (Hagenbach-Bischoff) inklusive Listenverbindungen,
 verifiziert sich gegen das tatsächliche Resultat 2023, und berechnet daraus,
 wie knapp einzelne Mandate entschieden wurden.
+
+## Ausführen
+
+```bash
+pip install -r requirements.txt
+pytest                     # Reproduktionstest und Margen-Tests
+streamlit run app.py       # App lokal starten
+```
 
 ## Grundhaltung
 
@@ -141,14 +154,6 @@ Sitzgewinn/
 └── data/
     ├── README.md              # Herkunft, Abrufdatum, bekannte Eigenheiten
     └── raw/
-```
-
-## Ausführen
-
-```bash
-pip install -r requirements.txt
-pytest                     # Reproduktionstest und Margen-Tests
-streamlit run app.py       # App lokal starten
 ```
 
 ## Lizenz und Nachnutzung
